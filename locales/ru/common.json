@@ -1,0 +1,34 @@
+{
+  "app": {
+    "title": "FinTech Solutions USA",
+    "subtitle": "Автономная финансовая аналитика США, налоговая оптимизация и AI-аудит Gemini 4 Neon",
+    "skipToContent": "Перейти к основному содержимому",
+    "versionLabel": "Релиз"
+  },
+  "common": {
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "delete": "Удалить",
+    "confirm": "Подтвердить",
+    "close": "Закрыть",
+    "refresh": "Обновить",
+    "loading": "Загрузка...",
+    "language": "Язык интерфейса",
+    "langEn": "EN",
+    "langRu": "RU",
+    "langHe": "עב",
+    "theme": "Тема оформления",
+    "themeSystem": "Системная",
+    "themeLight": "Светлая",
+    "themeDark": "Тёмная",
+    "settings": "Настройки",
+    "noData": "Нет данных",
+    "records": "записей",
+    "zeroTrustActive": "Zero-Trust API Auth: Активен"
+  },
+  "errors": {
+    "notFound": "Ресурс не найден",
+    "unauthorized": "Ошибка авторизации: требуется валидный заголовок X-FinTech-API-Key",
+    "serverError": "Внутренняя ошибка сервера"
+  }
+}

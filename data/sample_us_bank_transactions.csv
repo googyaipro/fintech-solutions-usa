@@ -1,0 +1,6 @@
+tx_id,date,type,amount,currency,category,counterparty,description
+USA-001,2026-11-02,INCOME,54000.00,USD,B2B Revenue,Pacific Coast Retail Inc,US Enterprise SaaS Q4 retainer
+USA-002,2026-11-08,INCOME,18000.00,EUR,B2B Revenue,Nordic Digital AB,Cross-border EU licensing wire
+USA-003,2026-11-11,EXPENSE,11800.00,USD,Marketing & Advertising,LinkedIn B2B Ads,Q4 executive ABM advertising campaign
+USA-004,2026-11-15,EXPENSE,3200.00,GBP,Contractor Services (1099-NEC),London Design Studio,UI/UX contractor milestone
+USA-005,2026-11-18,EXPENSE,9600.00,USD,Other Operating Expenses,Wells Fargo Cash Vault,ATM & cash deposit structuring review

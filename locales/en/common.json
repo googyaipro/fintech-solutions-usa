@@ -1,0 +1,34 @@
+{
+  "app": {
+    "title": "FinTech Solutions USA",
+    "subtitle": "Autonomous US Financial Analytics, Tax Optimization & Gemini 4 Neon CFO Platform",
+    "skipToContent": "Skip to main dashboard content",
+    "versionLabel": "Release"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "close": "Close",
+    "refresh": "Refresh",
+    "loading": "Loading...",
+    "language": "Interface language",
+    "langEn": "EN",
+    "langRu": "RU",
+    "langHe": "עב",
+    "theme": "Appearance",
+    "themeSystem": "System",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "settings": "Preferences",
+    "noData": "No data",
+    "records": "records",
+    "zeroTrustActive": "Zero-Trust API Auth: Active"
+  },
+  "errors": {
+    "notFound": "Resource not found",
+    "unauthorized": "Unauthorized: valid X-FinTech-API-Key header required",
+    "serverError": "Internal server error"
+  }
+}

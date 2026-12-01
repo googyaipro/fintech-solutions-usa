@@ -1,0 +1,10 @@
+tx_id,date,type,amount,currency,category,counterparty,description
+NEB-001,2026-11-02,INCOME,95000.00,USD,B2B Revenue,Stripe Enterprise Payout,Annual SaaS enterprise subscriptions batch #1
+NEB-002,2026-11-12,INCOME,90000.00,USD,B2B Revenue,AWS Marketplace Payout,Cloud SaaS marketplace settlement
+NEB-003,2026-11-05,EXPENSE,28500.00,USD,Payroll & W-2 Wages,Gusto Payroll,US W-2 engineering payroll run
+NEB-004,2026-11-06,EXPENSE,4200.00,USD,Payroll Taxes (FICA/FUTA),IRS EFTPS,Federal FICA & FUTA payroll tax deposit
+NEB-005,2026-11-09,EXPENSE,14500.00,USD,Cloud & SaaS Infrastructure,Amazon Web Services,Production EKS cluster & RDS database hosting
+NEB-006,2026-11-14,EXPENSE,13500.00,USD,Marketing & Advertising,Google Ads LLC,B2B SaaS demand generation campaign
+NEB-007,2026-11-18,EXPENSE,4800.00,USD,Contractor Services (1099-NEC),Alex Mercer Consulting,Independent security audit contractor (1099-NEC / W-9 required)
+NEB-008,2026-11-20,EXPENSE,2900.00,USD,Legal & CPA Services,Cooley & Delaware CPA,Delaware Franchise Tax & corporate legal counsel
+NEB-009,2026-11-22,EXPENSE,1900.00,USD,Cloud & SaaS Infrastructure,Datadog Inc,APM monitoring duplicate charge detected on card

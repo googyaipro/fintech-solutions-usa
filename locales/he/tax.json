@@ -1,0 +1,13 @@
+{
+  "llcName": "LLC / עוסק יחיד (Schedule C + SE 15.3%)",
+  "scorpName": "S-Corp (Form 1120-S + IRC §199A QBI)",
+  "ccorpName": "C-Corp (Form 1120 · 21% פדרלי + מדינה)",
+  "ircLawsRef": "IRC §11 (21% C-Corp), IRC §199A (20% QBI), IRC §164(f) (ניכוי 50% SE), IRC §1401 (SE/FICA)",
+  "wayfairRef": "South Dakota v. Wayfair, Inc. (סף Economic Nexus שנתי של $100,000)",
+  "adviceLlc": "במדינת {{state}}, חברת LLC יחידנית (Schedule C עם ניכוי 50% SE ו-20% QBI) מניבה את נטל המס הנמוך ביותר. חיסכון חודשי: ${{savings}}.",
+  "adviceScorp": "במדינת {{state}}, מבנה S-Corp (טופס 1120-S עם שכר W-2 סביר ו-20% QBI) מניב את נטל המס הנמוך ביותר. חיסכון חודשי: ${{savings}} (מגן FICA: ${{ficaSavings}}).",
+  "adviceCcorp": "במדינת {{state}}, מבנה C-Corp (שיעור פדרלי קבוע 21% IRC §11 + מס מדינתי) מניב את נטל המס הנמוך ביותר. חיסכון חודשי: ${{savings}}.",
+  "nexusCritical": "קריטי (Wayfair): תחזית המכירות השנתית (${{projected}}K) חורגת מסף $100K Economic Nexus ({{pct}}%). נדרש רישום Sales Tax מדינתי (אומדן 7.25% = ${{monthly}}/חודש).",
+  "nexusWarning": "אזהרה (Wayfair): תחזית המכירות השנתית (${{projected}}K) מתקרבת לסף $100K Economic Nexus ({{pct}}%). יש להיערך לרישום Sales Tax במדינות היעד.",
+  "nexusSafe": "תקין (Wayfair): תחזית מכירות שנתית של ${{projected}}K ({{pct}}% מסף $100K). מתחת לתקרת החובה לרישום Economic Nexus."
+}

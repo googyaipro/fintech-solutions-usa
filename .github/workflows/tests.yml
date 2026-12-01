@@ -1,0 +1,46 @@
+name: Automated Test Suite
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  test-python:
+    name: Backend Python Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Test & Blueprint Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest pytest-asyncio pytest-cov
+          if [ -f "pyproject.toml" ]; then
+            pip install -e ".[dev]"
+          fi
+          if [ -f "requirements.txt" ]; then
+            pip install -r requirements.txt
+          fi
+          if [ -f "templates/payments/requirements.txt" ]; then
+            pip install -r templates/payments/requirements.txt
+          fi
+          if [ -f "templates/telegram-rag-bot/requirements.txt" ]; then
+            pip install -r templates/telegram-rag-bot/requirements.txt
+          fi
+
+      - name: Run Pytest
+        run: |
+          if [ -d "tests" ]; then
+            pytest -v tests/
+          fi
+          if [ -d "templates/telegram-rag-bot/tests" ]; then
+            pytest -v templates/telegram-rag-bot/tests
+          fi

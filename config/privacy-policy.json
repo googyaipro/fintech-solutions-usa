@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "jurisdictions": [
+    "US_CCPA_CPRA",
+    "US_GLBA",
+    "EU_GDPR",
+    "UK_GDPR",
+    "EPRIVACY"
+  ],
+  "strictestCommonBaseline": true,
+  "consent": {
+    "cookieMode": "opt-in",
+    "granularPurposes": true,
+    "honorGpcSignal": true,
+    "doNotSellOrShareSupport": true,
+    "recordConsentProof": true
+  },
+  "dataSubjectRights": {
+    "accessExport": true,
+    "portabilityFormat": "json",
+    "erasure": true,
+    "maxResponseDays": 30
+  },
+  "dataMinimization": {
+    "piiRedactionInLogs": true,
+    "piiRedactionBeforeLLM": false,
+    "transientMediaProcessing": true
+  },
+  "retention": {
+    "dialogMemoryTtlSeconds": 7200,
+    "auditLogRetentionDays": 365,
+    "backupRetentionDays": 14
+  },
+  "residencyAndTransfers": {
+    "primaryStorageResidency": "client-controlled",
+    "crossBorderMechanism": "SCC_IDTA_DPA",
+    "zeroModelTrainingApiTier": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "llcName": "LLC / Sole Prop (Schedule C + SE 15.3%)",
+  "scorpName": "S-Corp (Form 1120-S + IRC §199A QBI)",
+  "ccorpName": "C-Corp (Form 1120 · 21% Federal + State)",
+  "ircLawsRef": "IRC §11 (21% C-Corp), IRC §199A (20% QBI), IRC §164(f) (50% SE deduction), IRC §1401 (SE/FICA)",
+  "wayfairRef": "South Dakota v. Wayfair, Inc. ($100,000 annual Economic Nexus threshold)",
+  "adviceLlc": "In {{state}}, Single-Member LLC (Schedule C with 50% SE & 20% QBI deductions) yields the lowest tax burden. Monthly savings: ${{savings}}.",
+  "adviceScorp": "In {{state}}, S-Corp (Form 1120-S with W-2 Reasonable Salary & 20% QBI) yields the lowest tax burden. Monthly savings: ${{savings}} (FICA shield: ${{ficaSavings}}).",
+  "adviceCcorp": "In {{state}}, C-Corp (21% flat IRC §11 + state corporate rate) yields the lowest tax burden. Monthly savings: ${{savings}}.",
+  "nexusCritical": "CRITICAL (Wayfair): Projected annual gross sales (${{projected}}K) exceed the $100K Economic Nexus threshold ({{pct}}%). State sales tax registration required (est. 7.25% = ${{monthly}}/mo).",
+  "nexusWarning": "WARNING (Wayfair): Projected annual gross sales (${{projected}}K) approach the $100K Economic Nexus threshold ({{pct}}%). Prepare multi-state sales tax registration.",
+  "nexusSafe": "SAFE (Wayfair): Projected annual gross sales ${{projected}}K ({{pct}}% of $100K threshold). Below Economic Nexus registration cap."
+}

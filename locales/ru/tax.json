@@ -1,0 +1,13 @@
+{
+  "llcName": "LLC / Sole Prop (Schedule C + SE 15.3%)",
+  "scorpName": "S-Corp (Form 1120-S + IRC §199A QBI)",
+  "ccorpName": "C-Corp (Form 1120 · 21% Federal + Штат)",
+  "ircLawsRef": "IRC §11 (21% C-Corp), IRC §199A (20% QBI), IRC §164(f) (вычет 50% SE), IRC §1401 (SE/FICA)",
+  "wayfairRef": "South Dakota v. Wayfair, Inc. (порог Economic Nexus $100,000/год)",
+  "adviceLlc": "В штате {{state}} минимальную налоговую нагрузку даёт LLC (Schedule C с вычетами 50% SE и 20% QBI). Экономия в месяц: ${{savings}}.",
+  "adviceScorp": "В штате {{state}} минимальную нагрузку даёт S-Corp (Form 1120-S: зарплата W-2 + дивиденды + 20% QBI). Экономия в месяц: ${{savings}} (щит FICA: ${{ficaSavings}}).",
+  "adviceCcorp": "В штате {{state}} оптимальна C-Corp (21% федеральный IRC §11 + корпоративный налог штата). Экономия в месяц: ${{savings}}.",
+  "nexusCritical": "КРИТИЧНО (Wayfair): Прогноз годовой выручки (${{projected}}K) превышает порог $100K Economic Nexus ({{pct}}%). Требуется регистрация Sales Tax (оценка 7.25% = ${{monthly}}/мес).",
+  "nexusWarning": "ВНИМАНИЕ (Wayfair): Прогноз выручки (${{projected}}K) приближается к порогу $100K Economic Nexus ({{pct}}%). Подготовьте регистрацию Sales Tax.",
+  "nexusSafe": "БЕЗОПАСНО (Wayfair): Прогноз годовой выручки ${{projected}}K ({{pct}}% от порога $100K). Ниже лимита обязательной регистрации Sales Tax."
+}

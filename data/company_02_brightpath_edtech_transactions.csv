@@ -1,0 +1,7 @@
+tx_id,date,type,amount,currency,category,counterparty,description
+BPE-001,2026-11-03,INCOME,32000.00,USD,B2B Revenue,Austin ISD & Texas Schools,Annual K-12 STEM platform license
+BPE-002,2026-11-15,INCOME,15000.00,EUR,B2B Revenue,Berlin EdTech Partner GmbH,European curriculum licensing fee
+BPE-003,2026-11-07,EXPENSE,12400.00,USD,Contractor Services (1099-NEC),Curriculum Authors Collective,1099-NEC independent instructional designers
+BPE-004,2026-11-11,EXPENSE,6800.00,USD,Marketing & Advertising,Meta Ads Platforms,US EdTech enrollment campaign
+BPE-005,2026-11-16,EXPENSE,4900.00,USD,Cloud & SaaS Infrastructure,Google Cloud & Cloudflare,LMS video streaming and CDN bandwidth
+BPE-006,2026-11-21,EXPENSE,3700.00,USD,Office Rent,WeWork Austin Congress Ave,Monthly coworking studio lease

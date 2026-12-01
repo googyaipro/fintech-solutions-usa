@@ -1,0 +1,313 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+
+  --surface-page-light: #f8fafc;
+  --surface-page-dark: #020617;
+  --surface-card-light: #ffffff;
+  --surface-card-dark: #0f172a;
+  --surface-muted-light: #f1f5f9;
+  --surface-muted-dark: #1e293b;
+  --border-subtle-light: #cbd5e1;
+  --border-subtle-dark: #334155;
+  --text-primary-light: #0f172a;
+  --text-primary-dark: #f8fafc;
+  --text-secondary-light: #475569;
+  --text-secondary-dark: #94a3b8;
+  --brand-accent-light: #2563eb;
+  --brand-accent-dark: #60a5fa;
+
+  --surface-page: var(--surface-page-light);
+  --surface-card: var(--surface-card-light);
+  --surface-muted: var(--surface-muted-light);
+  --border-subtle: var(--border-subtle-light);
+  --text-primary: var(--text-primary-light);
+  --text-secondary: var(--text-secondary-light);
+  --brand-accent: var(--brand-accent-light);
+
+  @media (prefers-color-scheme: dark) {
+    --surface-page: var(--surface-page-dark);
+    --surface-card: var(--surface-card-dark);
+    --surface-muted: var(--surface-muted-dark);
+    --border-subtle: var(--border-subtle-dark);
+    --text-primary: var(--text-primary-dark);
+    --text-secondary: var(--text-secondary-dark);
+    --brand-accent: var(--brand-accent-dark);
+  }
+
+  @supports (color: light-dark(white, black)) {
+    --surface-page: light-dark(var(--surface-page-light), var(--surface-page-dark));
+    --surface-card: light-dark(var(--surface-card-light), var(--surface-card-dark));
+    --surface-muted: light-dark(var(--surface-muted-light), var(--surface-muted-dark));
+    --border-subtle: light-dark(var(--border-subtle-light), var(--border-subtle-dark));
+    --text-primary: light-dark(var(--text-primary-light), var(--text-primary-dark));
+    --text-secondary: light-dark(var(--text-secondary-light), var(--text-secondary-dark));
+    --brand-accent: light-dark(var(--brand-accent-light), var(--brand-accent-dark));
+  }
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+}
+
+body {
+  margin: 0;
+  background-color: var(--surface-page);
+  color: var(--text-primary);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  accent-color: var(--brand-accent);
+}
+
+.themed-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+}
+
+.themed-muted {
+  background-color: var(--surface-muted);
+  border: 1px solid var(--border-subtle);
+}
+
+/* Accessibility skip-link and screen-reader utility */
+.visually-hidden {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.skip-link {
+  position: absolute;
+  inset-block-start: 0.75rem;
+  inset-inline-start: 0.75rem;
+  z-index: 60;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  background: var(--brand-accent);
+  color: #ffffff;
+  font-weight: 600;
+  transform: translateY(-200%);
+  transition: transform 0.15s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+/* Prevent scroll chaining beneath native modal <dialog> */
+dialog:modal {
+  overscroll-behavior: contain;
+  margin: auto;
+  max-inline-size: min(92vw, 40rem);
+  max-block-size: min(90vh, 46rem);
+  border-radius: 1rem;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--surface-card);
+  color: var(--text-primary);
+  padding: 1.5rem;
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.45);
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background-color: rgb(2 6 23 / 0.68);
+  backdrop-filter: blur(4px);
+}
+
+/* Polyfilled popover styling caveat: combine :popover-open and .\:popover-open */
+[popover]:is(:popover-open, .\:popover-open) {
+  display: block;
+}
+
+@supports not selector(:popover-open) {
+  [popover]:not(.\:popover-open) {
+    display: none;
+  }
+}
+
+/* Responsive container-query table pattern */
+.table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  max-block-size: min(460px, 70vh);
+  container-type: inline-size;
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+}
+
+.responsive-table {
+  inline-size: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: start;
+  font-size: 0.875rem;
+}
+
+.responsive-table caption {
+  padding: 0.75rem 1rem;
+  font-weight: 700;
+  text-align: start;
+  color: var(--text-primary);
+  background-color: var(--surface-muted);
+  border-block-end: 1px solid var(--border-subtle);
+}
+
+.responsive-table thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+  background-color: var(--surface-muted);
+}
+
+.responsive-table th,
+.responsive-table td {
+  padding: 0.75rem 1rem;
+  border-block-end: 1px solid var(--border-subtle);
+  vertical-align: top;
+}
+
+.responsive-table tbody th {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+  background-color: var(--surface-card);
+  font-weight: 600;
+}
+
+@container (width < 600px) {
+  .responsive-table,
+  .responsive-table thead,
+  .responsive-table tbody,
+  .responsive-table tr,
+  .responsive-table th,
+  .responsive-table td {
+    display: block;
+  }
+
+  .responsive-table thead {
+    display: none;
+  }
+
+  .responsive-table tbody tr {
+    margin-block-end: 0.75rem;
+    border: 1px solid var(--border-subtle);
+    border-radius: 0.5rem;
+    overflow: hidden;
+  }
+
+  .responsive-table tbody th {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 2;
+    background-color: var(--surface-muted);
+  }
+
+  .responsive-table td:nth-child(2)::before {
+    content: var(--label-2, "Date") ": ";
+    font-weight: 600;
+    color: var(--text-secondary);
+  }
+
+  .responsive-table td:nth-child(3)::before {
+    content: var(--label-3, "Category") ": ";
+    font-weight: 600;
+    color: var(--text-secondary);
+  }
+
+  .responsive-table td:nth-child(4)::before {
+    content: var(--label-4, "Amount") ": ";
+    font-weight: 600;
+    color: var(--text-secondary);
+  }
+
+  .responsive-table td:nth-child(5)::before {
+    content: var(--label-5, "Reason") ": ";
+    font-weight: 600;
+    color: var(--text-secondary);
+  }
+}
+
+/* Fallback for range slider & progress when accent-color is unsupported */
+@supports not (accent-color: auto) {
+  input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+  }
+
+  input[type="range"]::-webkit-slider-runnable-track {
+    height: 8px;
+    border-radius: 4px;
+    background: linear-gradient(
+      to right,
+      var(--brand-accent) var(--progress, 33%),
+      var(--border-subtle) var(--progress, 33%)
+    );
+  }
+
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+    background: var(--brand-accent);
+    margin-top: -4px;
+  }
+
+  progress {
+    -webkit-appearance: none;
+    appearance: none;
+    border: none;
+    height: 8px;
+    border-radius: 4px;
+    background-color: var(--border-subtle);
+  }
+
+  progress::-webkit-progress-bar {
+    background-color: var(--border-subtle);
+    border-radius: 4px;
+  }
+
+  progress::-webkit-progress-value {
+    background-color: var(--brand-accent);
+    border-radius: 4px;
+  }
+}
+
+/* Safe markdown typography for Gemini 4 Neon output */
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4 {
+  font-weight: 700;
+  margin-block-start: 1rem;
+  margin-block-end: 0.5rem;
+}
+
+.markdown-body ul {
+  margin-inline-start: 1.25rem;
+  margin-block-end: 0.75rem;
+  list-style-type: disc;
+}
+
+.markdown-body ol {
+  margin-inline-start: 1.25rem;
+  margin-block-end: 0.75rem;
+  list-style-type: decimal;
+}
+
+.markdown-body p {
+  margin-block-end: 0.65rem;
+}

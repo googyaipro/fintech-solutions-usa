@@ -1,0 +1,82 @@
+[
+  {
+    "tx_id": "HLF-001",
+    "date": "2026-11-01",
+    "type": "INCOME",
+    "amount": 195000.00,
+    "currency": "USD",
+    "category": "B2B Revenue",
+    "counterparty": "Target Distribution NY",
+    "description": "Northeast cold-chain freight contracts"
+  },
+  {
+    "tx_id": "HLF-002",
+    "date": "2026-11-14",
+    "type": "INCOME",
+    "amount": 115000.00,
+    "currency": "USD",
+    "category": "B2B Revenue",
+    "counterparty": "Sysco Wholesale Supply",
+    "description": "Mid-Atlantic intermodal logistics settlement"
+  },
+  {
+    "tx_id": "HLF-003",
+    "date": "2026-11-04",
+    "type": "EXPENSE",
+    "amount": 92000.00,
+    "currency": "USD",
+    "category": "Fleet & Fuel Operations",
+    "counterparty": "Pilot Flying J Fleet Corp",
+    "description": "Large monthly diesel & interstate fleet wire settlement"
+  },
+  {
+    "tx_id": "HLF-004",
+    "date": "2026-11-08",
+    "type": "EXPENSE",
+    "amount": 78500.00,
+    "currency": "USD",
+    "category": "Payroll & W-2 Wages",
+    "counterparty": "ADP Workforce Now",
+    "description": "CDL drivers & dispatch W-2 payroll"
+  },
+  {
+    "tx_id": "HLF-005",
+    "date": "2026-11-10",
+    "type": "EXPENSE",
+    "amount": 14500.00,
+    "currency": "USD",
+    "category": "Payroll Taxes (FICA/FUTA)",
+    "counterparty": "IRS & NYS Tax Dept",
+    "description": "Federal FICA/FUTA & NY state withholding"
+  },
+  {
+    "tx_id": "HLF-006",
+    "date": "2026-11-17",
+    "type": "EXPENSE",
+    "amount": 28000.00,
+    "currency": "USD",
+    "category": "Office Rent",
+    "counterparty": "Port Newark Terminal LLC",
+    "description": "Warehouse & cross-dock terminal lease"
+  },
+  {
+    "tx_id": "HLF-007",
+    "date": "2026-11-19",
+    "type": "EXPENSE",
+    "amount": 11500.00,
+    "currency": "USD",
+    "category": "Other Operating Expenses",
+    "counterparty": "JPMorgan Chase Branch #402",
+    "description": "Cash withdrawal for port drayage & lumpers (CTR threshold)"
+  },
+  {
+    "tx_id": "HLF-008",
+    "date": "2026-11-24",
+    "type": "EXPENSE",
+    "amount": 11000.00,
+    "currency": "USD",
+    "category": "Legal & CPA Services",
+    "counterparty": "NYC DOT & Freight Legal LLP",
+    "description": "Commercial carrier insurance & compliance audit"
+  }
+]

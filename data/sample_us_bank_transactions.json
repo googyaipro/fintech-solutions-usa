@@ -1,0 +1,74 @@
+[
+  {
+    "tx_id": "USA-001",
+    "date": "2026-11-02",
+    "type": "INCOME",
+    "amount": 54000.00,
+    "currency": "USD",
+    "category": "B2B Revenue",
+    "counterparty": "Pacific Coast Retail Inc",
+    "description": "US Enterprise SaaS Q4 retainer"
+  },
+  {
+    "tx_id": "USA-002",
+    "date": "2026-11-08",
+    "type": "INCOME",
+    "amount": 18000.00,
+    "currency": "EUR",
+    "fx_rate": 1.08,
+    "category": "B2B Revenue",
+    "counterparty": "Nordic Digital AB",
+    "description": "Cross-border EU licensing wire"
+  },
+  {
+    "tx_id": "USA-003",
+    "date": "2026-11-11",
+    "type": "EXPENSE",
+    "amount": 11800.00,
+    "currency": "USD",
+    "category": "Marketing & Advertising",
+    "counterparty": "LinkedIn B2B Ads",
+    "description": "Q4 executive ABM advertising campaign"
+  },
+  {
+    "tx_id": "USA-004",
+    "date": "2026-11-15",
+    "type": "EXPENSE",
+    "amount": 3200.00,
+    "currency": "GBP",
+    "fx_rate": 1.27,
+    "category": "Contractor Services (1099-NEC)",
+    "counterparty": "London Design Studio",
+    "description": "UI/UX contractor milestone"
+  },
+  {
+    "tx_id": "USA-005",
+    "date": "2026-11-18",
+    "type": "EXPENSE",
+    "amount": 9600.00,
+    "currency": "USD",
+    "category": "Other Operating Expenses",
+    "counterparty": "Wells Fargo Cash Vault",
+    "description": "ATM & cash deposit structuring review"
+  },
+  {
+    "tx_id": "USA-BAD-01",
+    "date": "2026-11-20",
+    "type": "EXPENSE",
+    "amount": -450.00,
+    "currency": "USD",
+    "category": "Cloud & SaaS Infrastructure",
+    "counterparty": "Bad Record Corp",
+    "description": "Negative amount quarantined to DLQ"
+  },
+  {
+    "tx_id": "USA-BAD-02",
+    "date": "not-a-date",
+    "type": "INCOME",
+    "amount": 1200.00,
+    "currency": "USD",
+    "category": "B2B Revenue",
+    "counterparty": "Malformed Date LLC",
+    "description": "Invalid ISO date quarantined to DLQ"
+  }
+]

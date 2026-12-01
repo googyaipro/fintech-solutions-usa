@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "project": "fintech-solutions-usa",
+  "version": "0.1.0",
+  "frameworkVersion": "1.5.0",
+  "profiles": [
+    "python",
+    "typescript",
+    "docker"
+  ],
+  "localization": {
+    "enabled": true,
+    "default": "en",
+    "supported": [
+      "en",
+      "ru",
+      "he"
+    ],
+    "policyFile": "config/i18n-policy.json"
+  },
+  "quality": {
+    "pre_commit": true,
+    "tests_required": true,
+    "security_checks": true,
+    "privacy_checks": true
+  },
+  "privacy": {
+    "enabled": true,
+    "policyFile": "config/privacy-policy.json"
+  }
+}

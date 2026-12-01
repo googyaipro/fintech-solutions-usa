@@ -1,0 +1,63 @@
+[
+  {
+    "tx_id": "BPE-001",
+    "date": "2026-11-03",
+    "type": "INCOME",
+    "amount": 32000.00,
+    "currency": "USD",
+    "category": "B2B Revenue",
+    "counterparty": "Austin ISD & Texas Schools",
+    "description": "Annual K-12 STEM platform license"
+  },
+  {
+    "tx_id": "BPE-002",
+    "date": "2026-11-15",
+    "type": "INCOME",
+    "amount": 15000.00,
+    "currency": "EUR",
+    "fx_rate": 1.08,
+    "category": "B2B Revenue",
+    "counterparty": "Berlin EdTech Partner GmbH",
+    "description": "European curriculum licensing fee"
+  },
+  {
+    "tx_id": "BPE-003",
+    "date": "2026-11-07",
+    "type": "EXPENSE",
+    "amount": 12400.00,
+    "currency": "USD",
+    "category": "Contractor Services (1099-NEC)",
+    "counterparty": "Curriculum Authors Collective",
+    "description": "1099-NEC independent instructional designers"
+  },
+  {
+    "tx_id": "BPE-004",
+    "date": "2026-11-11",
+    "type": "EXPENSE",
+    "amount": 6800.00,
+    "currency": "USD",
+    "category": "Marketing & Advertising",
+    "counterparty": "Meta Ads Platforms",
+    "description": "US EdTech enrollment campaign"
+  },
+  {
+    "tx_id": "BPE-005",
+    "date": "2026-11-16",
+    "type": "EXPENSE",
+    "amount": 4900.00,
+    "currency": "USD",
+    "category": "Cloud & SaaS Infrastructure",
+    "counterparty": "Google Cloud & Cloudflare",
+    "description": "LMS video streaming and CDN bandwidth"
+  },
+  {
+    "tx_id": "BPE-006",
+    "date": "2026-11-21",
+    "type": "EXPENSE",
+    "amount": 3700.00,
+    "currency": "USD",
+    "category": "Office Rent",
+    "counterparty": "WeWork Austin Congress Ave",
+    "description": "Monthly coworking studio lease"
+  }
+]

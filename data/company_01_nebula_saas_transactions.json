@@ -1,0 +1,92 @@
+[
+  {
+    "tx_id": "NEB-001",
+    "date": "2026-11-02",
+    "type": "INCOME",
+    "amount": 95000.00,
+    "currency": "USD",
+    "category": "B2B Revenue",
+    "counterparty": "Stripe Enterprise Payout",
+    "description": "Annual SaaS enterprise subscriptions batch #1"
+  },
+  {
+    "tx_id": "NEB-002",
+    "date": "2026-11-12",
+    "type": "INCOME",
+    "amount": 90000.00,
+    "currency": "USD",
+    "category": "B2B Revenue",
+    "counterparty": "AWS Marketplace Payout",
+    "description": "Cloud SaaS marketplace settlement"
+  },
+  {
+    "tx_id": "NEB-003",
+    "date": "2026-11-05",
+    "type": "EXPENSE",
+    "amount": 28500.00,
+    "currency": "USD",
+    "category": "Payroll & W-2 Wages",
+    "counterparty": "Gusto Payroll",
+    "description": "US W-2 engineering payroll run"
+  },
+  {
+    "tx_id": "NEB-004",
+    "date": "2026-11-06",
+    "type": "EXPENSE",
+    "amount": 4200.00,
+    "currency": "USD",
+    "category": "Payroll Taxes (FICA/FUTA)",
+    "counterparty": "IRS EFTPS",
+    "description": "Federal FICA & FUTA payroll tax deposit"
+  },
+  {
+    "tx_id": "NEB-005",
+    "date": "2026-11-09",
+    "type": "EXPENSE",
+    "amount": 14500.00,
+    "currency": "USD",
+    "category": "Cloud & SaaS Infrastructure",
+    "counterparty": "Amazon Web Services",
+    "description": "Production EKS cluster & RDS database hosting"
+  },
+  {
+    "tx_id": "NEB-006",
+    "date": "2026-11-14",
+    "type": "EXPENSE",
+    "amount": 13500.00,
+    "currency": "USD",
+    "category": "Marketing & Advertising",
+    "counterparty": "Google Ads LLC",
+    "description": "B2B SaaS demand generation campaign"
+  },
+  {
+    "tx_id": "NEB-007",
+    "date": "2026-11-18",
+    "type": "EXPENSE",
+    "amount": 4800.00,
+    "currency": "USD",
+    "category": "Contractor Services (1099-NEC)",
+    "counterparty": "Alex Mercer Consulting",
+    "description": "Independent security audit contractor (1099-NEC / W-9 required)"
+  },
+  {
+    "tx_id": "NEB-008",
+    "date": "2026-11-20",
+    "type": "EXPENSE",
+    "amount": 2900.00,
+    "currency": "USD",
+    "category": "Legal & CPA Services",
+    "counterparty": "Cooley & Delaware CPA",
+    "description": "Delaware Franchise Tax & corporate legal counsel"
+  },
+  {
+    "tx_id": "NEB-009",
+    "date": "2026-11-22",
+    "type": "EXPENSE",
+    "amount": 1900.00,
+    "currency": "USD",
+    "category": "Cloud & SaaS Infrastructure",
+    "counterparty": "Datadog Inc",
+    "description": "APM monitoring duplicate charge detected on card"
+  }
+]

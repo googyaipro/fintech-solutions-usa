@@ -1,0 +1,39 @@
+{
+  "batch": {
+    "empty": "אין מספיק נתונים: לא סופקו תנועות",
+    "payloadTooLarge": "האצווה נדחתה: מספר הרשומות ({{count}}) חורג ממגבלת האבטחה ({{max}})",
+    "fileTooLarge": "ההעלאה נדחתה: גודל הקובץ חורג ממגבלת האבטחה של {{maxMb}} MB",
+    "invalidFileType": "סוג קובץ לא נתמך או לא בטוח. פורמטים מותרים: .ofx, .qfx, .qbo, .csv, .json",
+    "malformedFile": "קובץ דף החשבון פגום או מכיל נתונים בינאריים אסורים",
+    "allQuarantined": "כל הרשומות שנשלחו נכשלו באימות והועברו להסגר (DLQ)",
+    "idempotentReplay": "שחזור אידמפוטנטי: הוחזר תצלום שמור ללא עיבוד כפול",
+    "ingestSuccess": "התנועות נקלטו והומרו ל-USD בדיוק Decimal מלא"
+  },
+  "dlq": {
+    "invalidObject": "שורת התנועה אינה אובייקט JSON תקין",
+    "invalidAmount": "הסכום חייב להיות ערך מספרי חיובי (> 0)",
+    "missingCurrency": "קוד מטבע ISO חסר או לא תקין",
+    "invalidType": "סוג הפעולה חייב להיות INCOME או EXPENSE",
+    "invalidDate": "פורמט תאריך לא תקין (נדרש YYYY-MM-DD או ISO 8601)",
+    "duplicateInBatch": "זוהתה תנועה זהה בתוך אותה אצווה"
+  },
+  "anomaly": {
+    "missingLiveFx": "שער החליפין החי ל-USD עבור {{currency}} אינו זמין (ללא הדמיות). נדרש fx_rate מפורש.",
+    "duplicateCharge": "חשד לחיוב כפול זוהה בתיאור התנועה",
+    "marketingSpike": "קפיצה חריגה בהוצאות שיווק (> $10,000 USD בתנועה בודדת)",
+    "largePayout": "העברה / הוצאה גדולה (> $50,000 USD) מחייבת ביקורת ואישור הנהלה",
+    "contractor1099": "ציות IRS Form 1099-NEC / W-9: תשלום לקבלן >= $600 USD מחייב טופס W-9/TIN מתועד",
+    "fincenCtr": "התראת FinCEN BSA / CTR: פעולת מזומן/כספומט >= $9,000–$10,000 USD (בדיקת CTR ומניעת פיצול)"
+  },
+  "services": {
+    "fxUnavailable": "מקור שערי החליפין החיים ל-USD אינו זמין כרגע",
+    "geminiMissingKey": "מפתח GEMINI_API_KEY אינו מוגדר; ביקורת ה-CFO החיה אינה זמינה",
+    "geminiFailed": "Google Gemini 4 Neon לא החזיר תשובה מובנית תקינה",
+    "telegramMissingConfig": "TELEGRAM_BOT_TOKEN או TELEGRAM_CHAT_ID אינם מוגדרים"
+  },
+  "auth": {
+    "invalidCredentials": "שם משתמש או סיסמה שגויים",
+    "sessionRequired": "נדרש אימות לגישה למשאב זה",
+    "tooManyAttempts": "יותר מדי ניסיונות התחברות כושלים. המתן דקה ונסה שוב."
+  }
+}

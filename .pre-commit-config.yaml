@@ -1,0 +1,60 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      # Basic file integrity
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+        args: ["--unsafe"]
+      - id: check-json
+      - id: check-merge-conflict
+
+      # Security
+      - id: detect-private-key
+
+  # Project-specific validation engines
+  - repo: local
+    hooks:
+      - id: security-scan
+        name: Security & Secret Leak Scanner
+        entry: python3 scripts/security_check.py
+        language: system
+        pass_filenames: true
+        types: [file]
+        exclude: ^.*\.(jpg|jpeg|png|gif|ico|webp|svg|woff|woff2|ttf|eot|mp4|webm|ogg|mp3|sqlite3|tar\.gz|zip)$
+
+      - id: i18n-consistency
+        name: Validate Multilingual Translations (7 Locales)
+        entry: python3 scripts/validate_i18n.py
+        language: system
+        pass_filenames: false
+        files: ^(locales/|config/i18n-policy\.json|scripts/validate_i18n\.py)
+
+      - id: privacy-compliance
+        name: Validate Multi-Jurisdiction Privacy Compliance
+        entry: python3 scripts/validate_privacy.py
+        language: system
+        pass_filenames: false
+        files: ^(config/privacy-policy\.json|scripts/validate_privacy\.py|.*\.(py|ts|tsx|js|jsx))$
+
+      - id: n8n-workflow-check
+        name: Validate n8n Workflows
+        entry: python3 scripts/validate_n8n.py
+        language: system
+        pass_filenames: true
+        files: (workflow|automation|n8n).*\.json$
+
+      - id: master-quality-gate
+        name: Master Project Quality Gate
+        entry: python3 scripts/validate_project.py
+        language: system
+        pass_filenames: false
+        stages: [pre-commit]
+
+      - id: conventional-commit-msg
+        name: Enforce Conventional Commits (SemVer Gate)
+        entry: python3 scripts/check_commit_msg.py
+        language: system
+        stages: [commit-msg]
+        always_run: true

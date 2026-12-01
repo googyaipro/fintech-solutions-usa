@@ -1,0 +1,29 @@
+services:
+  fintech_solutions_usa_app:
+    image: ${DOCKER_IMAGE:-igninum/fintech-solutions-usa:0.1.0}
+    pull_policy: always
+    container_name: fintech_solutions_usa_py
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: true
+    environment:
+      APP_ENV: production
+      APP_HOST: 0.0.0.0
+      APP_PORT: 8000
+      SQLITE_DB_PATH: /app/storage/fintech_solutions_usa.sqlite3
+    ports:
+      - "${APP_BIND_HOST:-127.0.0.1}:8000:8000"
+    volumes:
+      - ./storage:/app/storage
+    networks:
+      - fintech_internal
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 512M
+
+networks:
+  fintech_internal:
+    driver: bridge

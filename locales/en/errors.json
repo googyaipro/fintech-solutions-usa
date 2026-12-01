@@ -1,0 +1,39 @@
+{
+  "batch": {
+    "empty": "Insufficient data: no transactions supplied",
+    "payloadTooLarge": "Batch rejected: record count ({{count}}) exceeds security limit ({{max}})",
+    "fileTooLarge": "Upload rejected: file size exceeds the {{maxMb}} MB security limit",
+    "invalidFileType": "Unsupported or unsafe file type. Allowed formats: .ofx, .qfx, .qbo, .csv, .json",
+    "malformedFile": "Statement file is malformed or contains disallowed binary data",
+    "allQuarantined": "All submitted records failed validation and were placed in the Dead-Letter Queue (DLQ)",
+    "idempotentReplay": "Idempotent replay: cached snapshot returned without duplicate processing",
+    "ingestSuccess": "Transactions ingested and normalized to USD via Decimal engine"
+  },
+  "dlq": {
+    "invalidObject": "Transaction row is not a valid JSON object",
+    "invalidAmount": "Amount must be a positive numeric value (> 0)",
+    "missingCurrency": "Missing or invalid ISO currency code",
+    "invalidType": "Operation type must be INCOME or EXPENSE",
+    "invalidDate": "Invalid date format (expected YYYY-MM-DD or ISO 8601)",
+    "duplicateInBatch": "Identical transaction detected within the same batch"
+  },
+  "anomaly": {
+    "missingLiveFx": "Live USD FX rate for {{currency}} is unavailable (zero-stub mode). Explicit fx_rate required.",
+    "duplicateCharge": "Suspected duplicate charge detected in transaction description",
+    "marketingSpike": "Unusual marketing expenditure spike (> $10,000 USD in a single transaction)",
+    "largePayout": "Large wire / single expense (> $50,000 USD) requires executive authorization audit",
+    "contractor1099": "IRS Form 1099-NEC / W-9 compliance: contractor payout >= $600 USD requires TIN/W-9 on file",
+    "fincenCtr": "FinCEN BSA / CTR alert: cash/ATM transaction >= $9,000–$10,000 USD (CTR / anti-structuring review)"
+  },
+  "services": {
+    "fxUnavailable": "Live USD exchange rate feed is currently unavailable",
+    "geminiMissingKey": "GEMINI_API_KEY is not configured; live CFO audit is unavailable",
+    "geminiFailed": "Google Gemini 4 Neon did not return a valid structured response",
+    "telegramMissingConfig": "TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID is not configured"
+  },
+  "auth": {
+    "invalidCredentials": "Invalid username or password",
+    "sessionRequired": "Authentication required to access this resource",
+    "tooManyAttempts": "Too many failed sign-in attempts. Please wait a minute and retry."
+  }
+}

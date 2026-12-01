@@ -1,0 +1,34 @@
+{
+  "app": {
+    "title": "FinTech Solutions USA",
+    "subtitle": "פלטפורמה אוטונומית לניתוח פיננסי בארה״ב, אופטימיזציית מס וביקורת Gemini 4 Neon CFO",
+    "skipToContent": "דלג לתוכן הראשי של לוח הבקרה",
+    "versionLabel": "גרסה"
+  },
+  "common": {
+    "save": "שמור",
+    "cancel": "ביטול",
+    "delete": "מחק",
+    "confirm": "אישור",
+    "close": "סגור",
+    "refresh": "רענן",
+    "loading": "טוען...",
+    "language": "שפת ממשק",
+    "langEn": "EN",
+    "langRu": "RU",
+    "langHe": "עב",
+    "theme": "מראה",
+    "themeSystem": "מערכת",
+    "themeLight": "בהיר",
+    "themeDark": "כהה",
+    "settings": "העדפות",
+    "noData": "אין נתונים",
+    "records": "רשומות",
+    "zeroTrustActive": "אימות API מסוג Zero-Trust: פעיל"
+  },
+  "errors": {
+    "notFound": "המשאב לא נמצא",
+    "unauthorized": "אין הרשאה: נדרש כותר X-FinTech-API-Key תקין",
+    "serverError": "שגיאת שרת פנימית"
+  }
+}

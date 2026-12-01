@@ -1,0 +1,197 @@
+{
+  "header": {
+    "fxRatesLabel": "🇺🇸 שערי חליפין ל-USD:",
+    "fxLoading": "טוען שערי חליפין עדכניים ל-USD...",
+    "fxUnavailable": "שערי החליפין ל-USD אינם זמינים כעת",
+    "fedFundsLabel": "ריבית הפד {{rate}}%",
+    "ratesRefreshedToast": "שערי החליפין ל-USD עודכנו בהצלחה",
+    "ratesUnavailableToast": "נתוני שערי החליפין ל-USD אינם זמינים כרגע. לחץ על רענן לניסיון חוזר."
+  },
+  "toolbar": {
+    "companySelectLabel": "💼 חברה אמריקאית לניתוח:",
+    "stateSelectLabel": "🏛️ מדינה (מס ארה״ב):",
+    "noDataOption": "-- מצב ללא נתונים (בחר חברה אמריקאית) --",
+    "manualUploadBtn": "📥 העלאת דף בנק (OFX / QBO / CSV / JSON)",
+    "apiIntegrationBtn": "⚡ בדיקת API (cURL)",
+    "resetBtn": "↺ איפוס",
+    "resetNotice": "האיפוס הושלם: לוח הבקרה עבר למצב ללא נתונים."
+  },
+  "statusBar": {
+    "activeCompany": "ישות אמריקאית פעילה:",
+    "recordsProcessed": "רשומות שעובדו:",
+    "waitingDataset": "אין נתונים (בחר חברה אמריקאית או העלה דף חשבון)"
+  },
+  "kpi": {
+    "grossRevenue": "הכנסות ברוטו (USD)",
+    "revenueConfirmed": "✓ הכנסות מאומתות לפי US GAAP",
+    "opex": "הוצאות תפעול (OPEX)",
+    "expenseShare": "שיעור הוצאות:",
+    "taxDue": "אומדן מס מיטבי",
+    "qbiDeduction": "ניכוי IRC §199A QBI / חיסכון FICA:",
+    "netProfit": "רווח נקי (USD)",
+    "netMargin": "שולי רווח נקי:",
+    "ebitda": "EBITDA",
+    "awaitingData": "ממתין לתנועות מהחברה האמריקאית..."
+  },
+  "charts": {
+    "pnlTitle": "📊 דוח רווח והפסד ותזרים מזומנים חודשי (USD)",
+    "categoriesTitle": "🥧 התפלגות הוצאות תפעול (US GAAP)",
+    "barRevenue": "הכנסות",
+    "barOpex": "OPEX",
+    "barEbitda": "EBITDA",
+    "barNetProfit": "רווח נקי"
+  },
+  "simulator": {
+    "title": "⚖️ סימולטור מיסוי פדרלי ומדינתי בארה״ב",
+    "subtitle": "השוואת LLC (Schedule C + 15.3% SE) מול S-Corp (Form 1120-S + IRC §199A QBI) מול C-Corp (21% פדרלי + מדינה)",
+    "stateLabel": "מדינת התאגדות:",
+    "activeBadge": "מיטבי",
+    "llcLabel": "LLC / עוסק יחיד (Schedule C):",
+    "llcDesc": "15.3% מס עצמאים (SE) + ניכוי 50% SE (§164(f)) + 20% QBI + מדינה",
+    "scorpLabel": "S-Corp (Form 1120-S):",
+    "scorpDesc": "FICA רק על שכר W-2 + דיבידנדים פטורי FICA + 20% QBI + מדינה",
+    "ccorpLabel": "C-Corp (Form 1120):",
+    "ccorpDesc": "מס חברות פדרלי 21% (IRC §11) + מס מדינת {{state}} ({{rate}}%)",
+    "savingsCardTitle": "חיסכון בישות המיטבית:",
+    "recommendedLlc": "LLC Schedule C מיטבי (חיסכון {{amount}})",
+    "recommendedScorp": "S-Corp 1120-S מיטבי (חיסכון {{amount}})",
+    "recommendedCcorp": "C-Corp 1120 מיטבי (חיסכון {{amount}})",
+    "parityBadge": "שוויון נטל מס בין המבנים",
+    "opexSliderTitle": "🎛️ סימולטור What-If: שיעור הוצאות תפעול OPEX (10%–90%):",
+    "opexSliderSubtitle": "גרור את המחוון לבדיקת נקודת האיזון המיסויית בין שולי רווח שונים",
+    "salarySliderTitle": "💼 שיעור שכר W-2 סביר ב-S-Corp (25%–70%):",
+    "salarySliderSubtitle": "חלוקת תגמול סביר לפי כללי ה-IRS בין משכורת חייבת ב-FICA לחלוקת רווחים",
+    "simulatedShareLabel": "שיעור OPEX מדומה:",
+    "simulatedSalaryLabel": "שכר W-2:",
+    "resetSliderBtn": "↺ אפס מחוונים",
+    "tick10": "10% (SaaS רווחי)",
+    "tick50": "▲ 50% רווחיות בינונית",
+    "tick90": "90% (לוגיסטיקה / קמעונאות)",
+    "salaryTick25": "25% (אגרסיבי)",
+    "salaryTick40": "▲ 40% תקן IRS",
+    "salaryTick70": "70% (שמרני)",
+    "verdictActualTitle": "נתונים בפועל: {{company}} במדינת {{state}} (OPEX {{share}}%)",
+    "verdictSimTitle": "תרחיש What-If: {{company}} במדינת {{state}} (OPEX {{share}}% מול {{actual}}% בפועל)",
+    "verdictSummary": "המלצה: {{regime}}. מקדמת מס רבעונית (1040-ES / 1120-W): {{quarterly}}. מגן FICA ב-S-Corp: {{fica}}.",
+    "simulatedOpex": "OPEX מדומה:",
+    "quarterlyLabel": "מס רבעוני משוער:"
+  },
+  "nexus": {
+    "title": "⚖️ ניטור Wayfair Economic Nexus (Sales Tax)",
+    "capPill": "תקרה $100K/שנה",
+    "subtitle": "פסיקת South Dakota v. Wayfair: מעקב אוטומטי אחר סף הרישום למס מכירה במדינות ארה״ב",
+    "projectedAnnual": "מחזור מכירות שנתי חזוי (חודש × 12):",
+    "utilization": "ניצול סף $100K Nexus:",
+    "estimatedSalesTax": "אומדן Sales Tax משוקלל (7.25%):",
+    "annualSuffix": "/שנה",
+    "monthlySuffix": "/חודש",
+    "badgeSafe": "✓ מתחת לסף (< $100K)",
+    "badgeWarning": "⚠ התקרבות לסף $100K Nexus",
+    "badgeCritical": "▲ סף Economic Nexus נחצה (> $100K)"
+  },
+  "aiAudit": {
+    "title": "🤖 ביקורת US CPA ו-CFO (Google Gemini 4 Neon)",
+    "statusWaiting": "ממתין לנתונים",
+    "statusReady": "מוכן לניתוח",
+    "statusRunning": "Gemini 4 Neon מנתח...",
+    "statusCompleted": "הושלם בתוך {{seconds}} שנ׳",
+    "statusUnavailable": "AI API אינו זמין",
+    "runBtn": "✨ הפעל ניתוח Gemini 4 Neon",
+    "exportMdBtn": "📝 הורד .MD",
+    "copyBtn": "📋 העתק",
+    "exportPdfBtn": "📄 הורד PDF (A4)",
+    "exportXlsxBtn": "📊 יומן חריגות (.xlsx)",
+    "sendTelegramBtn": "✈️ שלח לטלגרם",
+    "viewFormatted": "מעוצב",
+    "viewRaw": "Markdown",
+    "anomaliesCardTitle": "🚨 התראות ציות וסיכון",
+    "taxCardTitle": "⚖️ ישות מס מיטבית בארה״ב",
+    "runwayCardTitle": "🛟 אורך נשימה פיננסי (USD)",
+    "readyPromptMarkdown": "### מדדי US GAAP עבור {{company}} חושבו\n\n* **הכנסות ברוטו:** {{revenue}}\n* **OPEX:** {{opex}}\n* **EBITDA:** {{ebitda}}\n* **רווח נקי:** {{netProfit}}\n* **התראות ציות וחריגות שזוהו:** {{anomaliesCount}}\n\n---\n\n**לחץ על \"הפעל ניתוח Gemini 4 Neon\" למעלה להפקת דוח הביקורת של US CPA ו-CFO.**",
+    "noDataMarkdown": "אין מספיק נתונים פיננסיים לניתוח.\n\nבחר חברה אמריקאית לדוגמה או העלה קובץ דף בנק OFX / QFX / QBO / CSV / JSON.",
+    "copiedToast": "דוח ביקורת ה-CFO הועתק ללוח",
+    "telegramSentToast": "הדוח הפיננסי והגרף נשלחו לטלגרם",
+    "requireDataToast": "בחר חברה או העלה תנועות תחילה",
+    "sections": {
+      "executiveSummary": "### 1. תקציר מנהלים",
+      "anomaliesReview": "### 2. סקירת חריגות וציות (1099-NEC / FinCEN)",
+      "taxStrategy": "### 3. אסטרטגיית מס בארה״ב (LLC / S-Corp / C-Corp ו-Wayfair Nexus)",
+      "runwayAssessment": "### 4. נזילות בדולרים ומוכנות למס רבעוני",
+      "topActions": "### 5. שלושת סדרי העדיפויות המובילים להנהלה"
+    }
+  },
+  "table": {
+    "caption": "🚨 התראות ציות שזוהו (1099-NEC / FinCEN) והסגר נתונים (DLQ)",
+    "colId": "מזהה תנועה",
+    "colDate": "תאריך",
+    "colCategory": "קטגוריה",
+    "colAmount": "סכום (USD)",
+    "colReason": "סיבת סיכון / הסגר",
+    "emptyState": "לא זוהו חריגות ציות או רשומות בהסגר."
+  },
+  "modals": {
+    "manualTitle": "📥 העלאת דף בנק אמריקאי ידנית",
+    "manualSubtitle": "ייבוא קבצי OFX, QFX, QBO (QuickBooks), CSV של Mercury/Chase או JSON",
+    "dropzoneTitle": "בחר קובץ דף חשבון מהמחשב שלך",
+    "dropzoneFormats": "פורמטים נתמכים: .ofx, .qfx, .qbo, .csv, .json",
+    "chooseFileBtn": "בחר קובץ דף חשבון",
+    "apiTitle": "⚡ אינטגרציית REST API ו-Webhook",
+    "apiSubtitle": "קליטת תנועות ישירה מ-QuickBooks, Mercury, Stripe או מערכות ERP",
+    "curlHint": "שליחת אצווה חתומה ב-USD באמצעות cURL:",
+    "copyCurlBtn": "העתק cURL",
+    "curlCopiedToast": "פקודת cURL הועתקה ללוח",
+    "runLiveTestBtn": "שלח תנועת POST לבדיקה",
+    "apiResponseLabel": "תגובת JSON מהשרת:"
+  },
+  "privacy": {
+    "bannerTitle": "🛡️ הודעת פרטיות והגנה על מידע פיננסי (US CCPA/CPRA · GLBA · GDPR)",
+    "bannerBody": "אחסון חיוני שומר את השפה וערכת הנושא שבחרת מקומית. אות Global Privacy Control (Sec-GPC: 1) נאכף אוטומטית.",
+    "gpcDetected": "זוהה אות Global Privacy Control (Sec-GPC: 1) והוא נאכף אוטומטית.",
+    "acceptOptional": "אשר דיאגנוסטיקה אופציונלית",
+    "rejectOptional": "דחה לא חיוני",
+    "dsarExportBtn": "ייצוא הנתונים שלי (JSON)",
+    "dsarForgetBtn": "מחק רשומות מקומיות"
+  },
+  "auth": {
+    "title": "כניסה לסביבת העבודה של US CFO",
+    "subtitle": "אנליטיקה לפי US GAAP, אופטימיזציית LLC/S-Corp/C-Corp, Wayfair Nexus וביקורת Gemini 4 Neon",
+    "securityBadge": "סשן Zero-Trust (HttpOnly HMAC)",
+    "usernameLabel": "שם משתמש",
+    "usernamePlaceholder": "הזן שם משתמש (לדוגמה demo)",
+    "passwordLabel": "סיסמה",
+    "passwordPlaceholder": "הזן סיסמה",
+    "showPassword": "הצג סיסמה",
+    "hidePassword": "הסתר סיסמה",
+    "submitBtn": "🔐 כניסה ללוח הבקרה",
+    "submittingBtn": "מאמת פרטי גישה...",
+    "demoCardTitle": "🎯 פרטי גישה להדגמה",
+    "demoLoginLabel": "משתמש:",
+    "demoPasswordLabel": "סיסמה:",
+    "fillDemoBtn": "✨ מילוי אוטומטי demo:demo",
+    "checkingSession": "מאמת סשן פעיל...",
+    "logoutBtn": "🚪 התנתק",
+    "loggedOutToast": "התנתקת מ-FinTech Solutions USA"
+  },
+  "companies": {
+    "nebula_saas": {
+      "badge": "☁️ 01. Nebula Cloud Inc. (DE C-Corp · 9 תנ׳)",
+      "name": "Nebula Cloud Inc. (Delaware SaaS C-Corp)",
+      "period": "נובמבר 2026"
+    },
+    "brightpath_edtech": {
+      "badge": "🎓 02. BrightPath EdTech LLC (TX LLC · 6 תנ׳)",
+      "name": "BrightPath EdTech LLC (Texas Pass-Through LLC)",
+      "period": "נובמבר 2026"
+    },
+    "heartland_freight": {
+      "badge": "🚚 03. Heartland Freight Corp (NY S-Corp · 8 תנ׳)",
+      "name": "Heartland Freight Corp (New York S-Corp)",
+      "period": "נובמבר 2026"
+    },
+    "us_sample": {
+      "badge": "🇺🇸 04. דוגמה רב-מטבעית ארה״ב (CA · 7 תנ׳ / DLQ)",
+      "name": "Pacific Coast Ventures Inc. (רב-מטבעי + DLQ)",
+      "period": "נובמבר 2026"
+    }
+  }
+}

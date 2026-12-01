@@ -1,0 +1,86 @@
+name: SemVer Release & Tag Verification
+
+on:
+  push:
+    tags:
+      - "v[0-9]*.[0-9]*.[0-9]*"
+
+permissions:
+  contents: write
+
+jobs:
+  verify-and-release:
+    name: Verify SemVer Parity & Publish Release
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify Tag Matches VERSION and project-profile.json
+        run: |
+          TAG_VERSION="${GITHUB_REF_NAME#v}"
+          FILE_VERSION="$(tr -d '[:space:]' < VERSION)"
+          PROFILE_VERSION="$(python3 -c 'import json; print(json.load(open("config/project-profile.json"))["version"])')"
+          echo "Tag: $TAG_VERSION | VERSION: $FILE_VERSION | Profile: $PROFILE_VERSION"
+          if [ "$TAG_VERSION" != "$FILE_VERSION" ] || [ "$TAG_VERSION" != "$PROFILE_VERSION" ]; then
+            echo "ERROR: SemVer mismatch between tag, VERSION, and project-profile.json" >&2
+            exit 1
+          fi
+
+      - name: Install Test & Blueprint Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest pytest-asyncio pre-commit
+          if [ -f "pyproject.toml" ]; then
+            pip install -e ".[dev]"
+          fi
+          if [ -f "requirements.txt" ]; then
+            pip install -r requirements.txt
+          fi
+          if [ -f "templates/payments/requirements.txt" ]; then
+            pip install -r templates/payments/requirements.txt
+          fi
+          if [ -f "templates/telegram-rag-bot/requirements.txt" ]; then
+            pip install -r templates/telegram-rag-bot/requirements.txt
+          fi
+
+      - name: Run Master Project Validation
+        run: python3 scripts/validate_project.py
+
+      - name: Run Automated Tests
+        run: |
+          if [ -d "tests" ]; then
+            pytest -v tests/
+          fi
+          if [ -d "templates/telegram-rag-bot/tests" ]; then
+            pytest -v templates/telegram-rag-bot/tests
+          fi
+
+      - name: Extract Release Notes from CHANGELOG.md
+        id: notes
+        run: |
+          python3 - <<'EOF'
+          from pathlib import Path
+          import os, re
+
+          version = os.environ["GITHUB_REF_NAME"].lstrip("v")
+          text = Path("CHANGELOG.md").read_text(encoding="utf-8")
+          pattern = re.compile(rf"^## \[{re.escape(version)}\].*?\n(.*?)(?=^## \[|\Z)", re.M | re.S)
+          match = pattern.search(text)
+          body = match.group(1).strip() if match else f"Release v{version}"
+          Path("release_notes.md").write_text(body + "\n", encoding="utf-8")
+          EOF
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: "Release ${{ github.ref_name }}"
+          body_path: release_notes.md
+          draft: false
+          prerelease: false

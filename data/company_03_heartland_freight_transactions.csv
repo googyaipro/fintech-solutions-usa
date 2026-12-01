@@ -1,0 +1,9 @@
+tx_id,date,type,amount,currency,category,counterparty,description
+HLF-001,2026-11-01,INCOME,195000.00,USD,B2B Revenue,Target Distribution NY,Northeast cold-chain freight contracts
+HLF-002,2026-11-14,INCOME,115000.00,USD,B2B Revenue,Sysco Wholesale Supply,Mid-Atlantic intermodal logistics settlement
+HLF-003,2026-11-04,EXPENSE,92000.00,USD,Fleet & Fuel Operations,Pilot Flying J Fleet Corp,Large monthly diesel & interstate fleet wire settlement
+HLF-004,2026-11-08,EXPENSE,78500.00,USD,Payroll & W-2 Wages,ADP Workforce Now,CDL drivers & dispatch W-2 payroll
+HLF-005,2026-11-10,EXPENSE,14500.00,USD,Payroll Taxes (FICA/FUTA),IRS & NYS Tax Dept,Federal FICA/FUTA & NY state withholding
+HLF-006,2026-11-17,EXPENSE,28000.00,USD,Office Rent,Port Newark Terminal LLC,Warehouse & cross-dock terminal lease
+HLF-007,2026-11-19,EXPENSE,11500.00,USD,Other Operating Expenses,JPMorgan Chase Branch #402,Cash withdrawal for port drayage & lumpers (CTR threshold)
+HLF-008,2026-11-24,EXPENSE,11000.00,USD,Legal & CPA Services,NYC DOT & Freight Legal LLP,Commercial carrier insurance & compliance audit

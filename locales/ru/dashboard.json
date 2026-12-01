@@ -1,0 +1,197 @@
+{
+  "header": {
+    "fxRatesLabel": "🇺🇸 Курсы к USD:",
+    "fxLoading": "Загрузка актуальных курсов USD...",
+    "fxUnavailable": "Курсы валют к USD недоступны",
+    "fedFundsLabel": "Ставка ФРС {{rate}}%",
+    "ratesRefreshedToast": "Курсы валют к USD успешно обновлены",
+    "ratesUnavailableToast": "Сервис курсов валют к USD временно недоступен. Нажмите Обновить."
+  },
+  "toolbar": {
+    "companySelectLabel": "💼 Компания США для анализа:",
+    "stateSelectLabel": "🏛️ Штат (Налоги):",
+    "noDataOption": "-- Режим без данных (выберите компанию США) --",
+    "manualUploadBtn": "📥 Загрузить выписку (OFX / QBO / CSV / JSON)",
+    "apiIntegrationBtn": "⚡ Тест API (cURL)",
+    "resetBtn": "↺ Сбросить",
+    "resetNotice": "Сброс выполнен: дашборд переведён в режим без данных."
+  },
+  "statusBar": {
+    "activeCompany": "Активная компания США:",
+    "recordsProcessed": "Обработано записей:",
+    "waitingDataset": "Нет данных (выберите компанию США или загрузите выписку)"
+  },
+  "kpi": {
+    "grossRevenue": "ВАЛОВАЯ ВЫРУЧКА (USD)",
+    "revenueConfirmed": "✓ Подтверждённая выручка US GAAP",
+    "opex": "ОПЕРАЦИОННЫЕ РАСХОДЫ",
+    "expenseShare": "Доля расходов:",
+    "taxDue": "ОПТИМАЛЬНЫЙ НАЛОГ",
+    "qbiDeduction": "Вычет IRC §199A QBI / экономия FICA:",
+    "netProfit": "ЧИСТАЯ ПРИБЫЛЬ (USD)",
+    "netMargin": "Чистая маржа:",
+    "ebitda": "EBITDA",
+    "awaitingData": "Ожидание транзакций компании США..."
+  },
+  "charts": {
+    "pnlTitle": "📊 Ежемесячный P&L и денежный поток (USD)",
+    "categoriesTitle": "🥧 Структура расходов OPEX (US GAAP)",
+    "barRevenue": "Выручка",
+    "barOpex": "OPEX",
+    "barEbitda": "EBITDA",
+    "barNetProfit": "Чистая прибыль"
+  },
+  "simulator": {
+    "title": "⚖️ Симулятор налоговых режимов США (Federal + State)",
+    "subtitle": "Сравнение LLC (Schedule C + 15.3% SE) vs S-Corp (Form 1120-S + IRC §199A QBI) vs C-Corp (21% Federal + Штат)",
+    "stateLabel": "Штат регистрации:",
+    "activeBadge": "ВЫГОДНЕЕ",
+    "llcLabel": "LLC / ИП (Schedule C):",
+    "llcDesc": "15.3% SE Tax + вычет 50% SE (§164(f)) + 20% QBI + налог штата",
+    "scorpLabel": "S-Corp (Form 1120-S):",
+    "scorpDesc": "FICA только с зарплаты W-2 + дивиденды без FICA + 20% QBI + Штат",
+    "ccorpLabel": "C-Corp (Form 1120):",
+    "ccorpDesc": "21% Федеральный налог (IRC §11) + налог штата {{state}} ({{rate}}%)",
+    "savingsCardTitle": "Экономия на оптимальном режиме:",
+    "recommendedLlc": "Оптимально LLC Schedule C (экономия {{amount}})",
+    "recommendedScorp": "Оптимально S-Corp 1120-S (экономия {{amount}})",
+    "recommendedCcorp": "Оптимально C-Corp 1120 (экономия {{amount}})",
+    "parityBadge": "Паритет налоговой нагрузки",
+    "opexSliderTitle": "🎛️ What-If симулятор: Доля расходов OPEX (10%–90%):",
+    "opexSliderSubtitle": "Передвигайте ползунок, чтобы оценить налоговую нагрузку при разной маржинальности",
+    "salarySliderTitle": "💼 Доля зарплаты W-2 в S-Corp (25%–70%):",
+    "salarySliderSubtitle": "Разумная компенсация по правилам IRS между зарплатой (FICA) и распределением прибыли",
+    "simulatedShareLabel": "Доля OPEX:",
+    "simulatedSalaryLabel": "Зарплата W-2:",
+    "resetSliderBtn": "↺ Сбросить ползунки",
+    "tick10": "10% (SaaS)",
+    "tick50": "▲ 50% Средняя маржа",
+    "tick90": "90% (Логистика / Ритейл)",
+    "salaryTick25": "25% (Агрессивно)",
+    "salaryTick40": "▲ 40% Бенчмарк IRS",
+    "salaryTick70": "70% (Консервативно)",
+    "verdictActualTitle": "Фактические метрики: {{company}} в штате {{state}} (OPEX {{share}}%)",
+    "verdictSimTitle": "Сценарий What-If: {{company}} в штате {{state}} (OPEX {{share}}% против факта {{actual}}%)",
+    "verdictSummary": "Рекомендация: {{regime}}. Квартальный аванс (1040-ES / 1120-W): {{quarterly}}. Щит FICA в S-Corp: {{fica}}.",
+    "simulatedOpex": "Моделируемый OPEX:",
+    "quarterlyLabel": "Квартальный налог:"
+  },
+  "nexus": {
+    "title": "⚖️ Монитор Wayfair Economic Nexus (Sales Tax)",
+    "capPill": "Порог $100K/год",
+    "subtitle": "Прецедент South Dakota v. Wayfair: контроль порога обязательной регистрации Sales Tax в штатах США",
+    "projectedAnnual": "Прогноз годовой выручки (мес × 12):",
+    "utilization": "Использование порога $100K Nexus:",
+    "estimatedSalesTax": "Оценка Sales Tax (7.25%):",
+    "annualSuffix": "/год",
+    "monthlySuffix": "/мес",
+    "badgeSafe": "✓ В пределах лимита (< $100K)",
+    "badgeWarning": "⚠ Приближение к порогу $100K",
+    "badgeCritical": "▲ Порог Nexus превышен (> $100K)"
+  },
+  "aiAudit": {
+    "title": "🤖 Аудит US CPA и CFO (Google Gemini 4 Neon)",
+    "statusWaiting": "Ожидание данных",
+    "statusReady": "Готово к анализу",
+    "statusRunning": "Gemini 4 Neon анализирует...",
+    "statusCompleted": "Готово за {{seconds}}с",
+    "statusUnavailable": "AI API недоступен",
+    "runBtn": "✨ Запустить анализ Gemini 4 Neon",
+    "exportMdBtn": "📝 Скачать .MD",
+    "copyBtn": "📋 Копировать",
+    "exportPdfBtn": "📄 Скачать PDF (A4)",
+    "exportXlsxBtn": "📊 Реестр аномалий (.xlsx)",
+    "sendTelegramBtn": "✈️ Отправить в Telegram",
+    "viewFormatted": "Отчёт",
+    "viewRaw": "Markdown",
+    "anomaliesCardTitle": "🚨 Риски и комплаенс",
+    "taxCardTitle": "⚖️ Оптимальный режим США",
+    "runwayCardTitle": "🛟 Запас прочности (USD)",
+    "readyPromptMarkdown": "### Метрики US GAAP для {{company}} рассчитаны\n\n* **Валовая выручка:** {{revenue}}\n* **OPEX:** {{opex}}\n* **EBITDA:** {{ebitda}}\n* **Чистая прибыль:** {{netProfit}}\n* **Обнаружено рисков/аномалий:** {{anomaliesCount}}\n\n---\n\n**Нажмите кнопку «Запустить анализ Gemini 4 Neon» выше для формирования заключения US CPA & CFO.**",
+    "noDataMarkdown": "Недостаточно финансовых данных для анализа.\n\nВыберите тестовую компанию США или загрузите выписку OFX / QFX / QBO / CSV / JSON.",
+    "copiedToast": "Отчёт US CFO скопирован в буфер обмена",
+    "telegramSentToast": "Финансовый отчёт США и график отправлены в Telegram",
+    "requireDataToast": "Сначала выберите компанию или загрузите транзакции",
+    "sections": {
+      "executiveSummary": "### 1. Краткое резюме месяца",
+      "anomaliesReview": "### 2. Разбор аномалий и комплаенса (1099-NEC / FinCEN)",
+      "taxStrategy": "### 3. Налоговая стратегия США (LLC / S-Corp / C-Corp и Wayfair Nexus)",
+      "runwayAssessment": "### 4. Ликвидность USD и квартальные налоги",
+      "topActions": "### 5. ТОП-3 приоритета финдиректора"
+    }
+  },
+  "table": {
+    "caption": "🚨 Комплаенс-алерты (1099-NEC / FinCEN) и карантин (DLQ)",
+    "colId": "ID транзакции",
+    "colDate": "Дата",
+    "colCategory": "Категория",
+    "colAmount": "Сумма (USD)",
+    "colReason": "Причина риска / карантина",
+    "emptyState": "Подозрительных операций и отклонённых записей не обнаружено."
+  },
+  "modals": {
+    "manualTitle": "📥 Ручная загрузка банковской выписки США",
+    "manualSubtitle": "Импорт выписок OFX, QFX, QBO (QuickBooks), CSV (Mercury/Chase) или JSON",
+    "dropzoneTitle": "Выберите файл выписки на компьютере",
+    "dropzoneFormats": "Поддерживаемые форматы: .ofx, .qfx, .qbo, .csv, .json",
+    "chooseFileBtn": "Выбрать файл выписки",
+    "apiTitle": "⚡ Интеграция по REST API и Webhook",
+    "apiSubtitle": "Прямая передача транзакций из QuickBooks, Mercury, Stripe или ERP",
+    "curlHint": "Отправка подписанного батча в USD через cURL:",
+    "copyCurlBtn": "Копировать cURL",
+    "curlCopiedToast": "Команда cURL скопирована в буфер",
+    "runLiveTestBtn": "Отправить тестовую POST-транзакцию",
+    "apiResponseLabel": "JSON-ответ сервера:"
+  },
+  "privacy": {
+    "bannerTitle": "🛡️ Приватность и защита финансовых данных (US CCPA/CPRA · GLBA · GDPR)",
+    "bannerBody": "Техническое хранилище запоминает выбранный язык и тему локально. Сигнал Global Privacy Control (Sec-GPC: 1) учитывается автоматически.",
+    "gpcDetected": "Обнаружен сигнал Global Privacy Control (Sec-GPC: 1) — отказ от трекинга применён.",
+    "acceptOptional": "Принять опциональную диагностику",
+    "rejectOptional": "Только технически необходимые",
+    "dsarExportBtn": "Выгрузить мои данные (JSON)",
+    "dsarForgetBtn": "Удалить локальные записи"
+  },
+  "auth": {
+    "title": "Вход в рабочий кабинет US CFO",
+    "subtitle": "Финансовая аналитика US GAAP, оптимизация LLC/S-Corp/C-Corp, Wayfair Nexus и аудит Gemini 4 Neon",
+    "securityBadge": "Zero-Trust сессия (HttpOnly HMAC)",
+    "usernameLabel": "Логин",
+    "usernamePlaceholder": "Введите логин (например, demo)",
+    "passwordLabel": "Пароль",
+    "passwordPlaceholder": "Введите пароль",
+    "showPassword": "Показать пароль",
+    "hidePassword": "Скрыть пароль",
+    "submitBtn": "🔐 Войти в дашборд",
+    "submittingBtn": "Проверка учётных данных...",
+    "demoCardTitle": "🎯 Демо-доступ для ознакомления",
+    "demoLoginLabel": "Логин:",
+    "demoPasswordLabel": "Пароль:",
+    "fillDemoBtn": "✨ Заполнить demo:demo",
+    "checkingSession": "Проверка активной сессии...",
+    "logoutBtn": "🚪 Выйти",
+    "loggedOutToast": "Вы вышли из FinTech Solutions USA"
+  },
+  "companies": {
+    "nebula_saas": {
+      "badge": "☁️ 01. Nebula Cloud Inc. (DE C-Corp · 9 оп.)",
+      "name": "Nebula Cloud Inc. (Delaware SaaS C-Corp)",
+      "period": "Ноябрь 2026"
+    },
+    "brightpath_edtech": {
+      "badge": "🎓 02. BrightPath EdTech LLC (TX LLC · 6 оп.)",
+      "name": "BrightPath EdTech LLC (Texas LLC)",
+      "period": "Ноябрь 2026"
+    },
+    "heartland_freight": {
+      "badge": "🚚 03. Heartland Freight Corp (NY S-Corp · 8 оп.)",
+      "name": "Heartland Freight Corp (New York S-Corp)",
+      "period": "Ноябрь 2026"
+    },
+    "us_sample": {
+      "badge": "🇺🇸 04. US Multi-Currency Sample (CA · 7 оп. / DLQ)",
+      "name": "Pacific Coast Ventures Inc. (Мультивалюта + DLQ)",
+      "period": "Ноябрь 2026"
+    }
+  }
+}

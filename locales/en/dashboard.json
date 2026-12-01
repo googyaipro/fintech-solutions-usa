@@ -1,0 +1,197 @@
+{
+  "header": {
+    "fxRatesLabel": "🇺🇸 USD FX Rates:",
+    "fxLoading": "Fetching live USD exchange rates...",
+    "fxUnavailable": "USD exchange rates are unavailable",
+    "fedFundsLabel": "Fed Funds {{rate}}%",
+    "ratesRefreshedToast": "Live USD FX rates updated successfully",
+    "ratesUnavailableToast": "Live USD FX data is currently unavailable. Click Refresh to retry."
+  },
+  "toolbar": {
+    "companySelectLabel": "💼 US Company for analysis:",
+    "stateSelectLabel": "🏛️ Tax State:",
+    "noDataOption": "-- No Data Mode (select a US company) --",
+    "manualUploadBtn": "📥 Upload Statement (OFX / QBO / CSV / JSON)",
+    "apiIntegrationBtn": "⚡ Test API (cURL)",
+    "resetBtn": "↺ Reset",
+    "resetNotice": "Reset complete: dashboard switched to No Data Mode."
+  },
+  "statusBar": {
+    "activeCompany": "Active US entity:",
+    "recordsProcessed": "Processed records:",
+    "waitingDataset": "No data (select a US company or upload a statement)"
+  },
+  "kpi": {
+    "grossRevenue": "GROSS REVENUE (USD)",
+    "revenueConfirmed": "✓ Verified US GAAP revenue",
+    "opex": "OPERATING EXPENSES",
+    "expenseShare": "Expense share:",
+    "taxDue": "OPTIMAL TAX ESTIMATE",
+    "qbiDeduction": "IRC §199A QBI / FICA savings:",
+    "netProfit": "NET PROFIT (USD)",
+    "netMargin": "Net margin:",
+    "ebitda": "EBITDA",
+    "awaitingData": "Awaiting US entity transactions..."
+  },
+  "charts": {
+    "pnlTitle": "📊 Monthly P&L & Cash Flow (USD)",
+    "categoriesTitle": "🥧 OPEX Category Structure (US GAAP)",
+    "barRevenue": "Revenue",
+    "barOpex": "OPEX",
+    "barEbitda": "EBITDA",
+    "barNetProfit": "Net Profit"
+  },
+  "simulator": {
+    "title": "⚖️ US Federal & State Tax Entity Simulator",
+    "subtitle": "Compare LLC (Schedule C + 15.3% SE) vs S-Corp (Form 1120-S + IRC §199A QBI) vs C-Corp (21% Federal + State)",
+    "stateLabel": "Jurisdiction State:",
+    "activeBadge": "OPTIMAL",
+    "llcLabel": "LLC / Sole Prop (Schedule C):",
+    "llcDesc": "15.3% SE Tax + 50% SE deduction (§164(f)) + 20% QBI + State",
+    "scorpLabel": "S-Corp (Form 1120-S):",
+    "scorpDesc": "W-2 Salary FICA + FICA-free distributions + 20% QBI + State",
+    "ccorpLabel": "C-Corp (Form 1120):",
+    "ccorpDesc": "21% Federal Corporate Rate (IRC §11) + {{state}} Corp ({{rate}}%)",
+    "savingsCardTitle": "Optimal Entity Savings:",
+    "recommendedLlc": "LLC Schedule C optimal (saves {{amount}})",
+    "recommendedScorp": "S-Corp 1120-S optimal (saves {{amount}})",
+    "recommendedCcorp": "C-Corp 1120 optimal (saves {{amount}})",
+    "parityBadge": "Tax parity across entity structures",
+    "opexSliderTitle": "🎛️ What-If Simulator: OPEX Expense Share (10%–90%):",
+    "opexSliderSubtitle": "Adjust operating expense ratio to test entity tax break-even across margins",
+    "salarySliderTitle": "💼 S-Corp Reasonable W-2 Salary Share (25%–70%):",
+    "salarySliderSubtitle": "IRS reasonable compensation split between FICA-taxed W-2 wages and distributions",
+    "simulatedShareLabel": "Simulated OPEX:",
+    "simulatedSalaryLabel": "W-2 Salary:",
+    "resetSliderBtn": "↺ Reset Sliders",
+    "tick10": "10% (High-Margin SaaS)",
+    "tick50": "▲ 50% Mid-Margin",
+    "tick90": "90% (Logistics / Retail)",
+    "salaryTick25": "25% (Aggressive)",
+    "salaryTick40": "▲ 40% IRS Benchmark",
+    "salaryTick70": "70% (Conservative)",
+    "verdictActualTitle": "Actual Metrics: {{company}} in {{state}} (OPEX {{share}}%)",
+    "verdictSimTitle": "What-If Scenario: {{company}} in {{state}} (OPEX {{share}}% vs actual {{actual}}%)",
+    "verdictSummary": "Recommended: {{regime}}. Quarterly estimated tax (1040-ES / 1120-W): {{quarterly}}. S-Corp FICA shield: {{fica}}.",
+    "simulatedOpex": "Simulated OPEX:",
+    "quarterlyLabel": "Est. Quarterly Tax:"
+  },
+  "nexus": {
+    "title": "⚖️ Wayfair Economic Nexus Monitor (Sales Tax)",
+    "capPill": "Threshold $100K/yr",
+    "subtitle": "South Dakota v. Wayfair (138 S. Ct. 2080): automated state sales tax registration threshold tracking",
+    "projectedAnnual": "Projected Annual Gross Sales (mo × 12):",
+    "utilization": "$100K Nexus Threshold Utilization:",
+    "estimatedSalesTax": "Est. Benchmark Sales Tax (7.25%):",
+    "annualSuffix": "/yr",
+    "monthlySuffix": "/mo",
+    "badgeSafe": "✓ Below Nexus (< $100K)",
+    "badgeWarning": "⚠ Approaching $100K Nexus",
+    "badgeCritical": "▲ Economic Nexus Triggered (> $100K)"
+  },
+  "aiAudit": {
+    "title": "🤖 US CPA & CFO Audit (Google Gemini 4 Neon)",
+    "statusWaiting": "Awaiting data",
+    "statusReady": "Ready for analysis",
+    "statusRunning": "Gemini 4 Neon analyzing...",
+    "statusCompleted": "Completed in {{seconds}}s",
+    "statusUnavailable": "AI API unavailable",
+    "runBtn": "✨ Run Gemini 4 Neon Analysis",
+    "exportMdBtn": "📝 Download .MD",
+    "copyBtn": "📋 Copy",
+    "exportPdfBtn": "📄 Download PDF (A4)",
+    "exportXlsxBtn": "📊 Anomalies Registry (.xlsx)",
+    "sendTelegramBtn": "✈️ Send to Telegram",
+    "viewFormatted": "Formatted",
+    "viewRaw": "Markdown",
+    "anomaliesCardTitle": "🚨 Compliance & Risk Alerts",
+    "taxCardTitle": "⚖️ Optimal US Entity",
+    "runwayCardTitle": "🛟 USD Cash Runway",
+    "readyPromptMarkdown": "### US GAAP metrics for {{company}} are calculated\n\n* **Gross Revenue:** {{revenue}}\n* **OPEX:** {{opex}}\n* **EBITDA:** {{ebitda}}\n* **Net Profit:** {{netProfit}}\n* **Compliance & risk alerts:** {{anomaliesCount}}\n\n---\n\n**Click \"Run Gemini 4 Neon Analysis\" above to generate the US CPA & CFO audit report.**",
+    "noDataMarkdown": "Insufficient financial data for analysis.\n\nSelect a US reference company or upload an OFX / QFX / QBO / CSV / JSON statement first.",
+    "copiedToast": "US CFO audit report copied to clipboard",
+    "telegramSentToast": "US financial report and chart dispatched to Telegram",
+    "requireDataToast": "Select a company or upload transactions first",
+    "sections": {
+      "executiveSummary": "### 1. Executive Summary",
+      "anomaliesReview": "### 2. Compliance & Anomaly Review (1099-NEC / FinCEN)",
+      "taxStrategy": "### 3. US Tax Strategy (LLC / S-Corp / C-Corp & Wayfair Nexus)",
+      "runwayAssessment": "### 4. USD Liquidity & Quarterly Tax Readiness",
+      "topActions": "### 5. Top 3 Executive Priorities"
+    }
+  },
+  "table": {
+    "caption": "🚨 Detected Compliance Alerts (1099-NEC / FinCEN) & Dead-Letter Quarantine",
+    "colId": "Transaction ID",
+    "colDate": "Date",
+    "colCategory": "Category",
+    "colAmount": "Amount (USD)",
+    "colReason": "Compliance / Quarantine Reason",
+    "emptyState": "No compliance alerts or quarantined records detected."
+  },
+  "modals": {
+    "manualTitle": "📥 Manual US Bank Statement Upload",
+    "manualSubtitle": "Import OFX, QFX, QBO (QuickBooks), Mercury/Chase CSV, or JSON files",
+    "dropzoneTitle": "Choose a statement file from your computer",
+    "dropzoneFormats": "Supported formats: .ofx, .qfx, .qbo, .csv, .json",
+    "chooseFileBtn": "Browse Statement File",
+    "apiTitle": "⚡ REST API & Webhook Ingestion",
+    "apiSubtitle": "Direct transaction ingestion from QuickBooks, Mercury, Stripe, or ERP middleware",
+    "curlHint": "Send a signed USD batch request via cURL:",
+    "copyCurlBtn": "Copy cURL",
+    "curlCopiedToast": "cURL command copied to clipboard",
+    "runLiveTestBtn": "Send Test POST Transaction",
+    "apiResponseLabel": "Server JSON Response:"
+  },
+  "privacy": {
+    "bannerTitle": "🛡️ Privacy & Financial Data Notice (US CCPA/CPRA · GLBA · GDPR)",
+    "bannerBody": "Essential storage keeps your chosen language and theme locally. Global Privacy Control (Sec-GPC: 1) and opt-in telemetry controls are enforced automatically.",
+    "gpcDetected": "Global Privacy Control (Sec-GPC: 1) detected and honored automatically.",
+    "acceptOptional": "Accept Optional Diagnostics",
+    "rejectOptional": "Reject Non-Essential",
+    "dsarExportBtn": "Export My Data (JSON)",
+    "dsarForgetBtn": "Erase Local Records"
+  },
+  "auth": {
+    "title": "Sign In to US CFO Workspace",
+    "subtitle": "US GAAP analytics, LLC/S-Corp/C-Corp tax optimization, Wayfair Nexus, and Gemini 4 Neon audit",
+    "securityBadge": "Zero-Trust Session (HttpOnly HMAC)",
+    "usernameLabel": "Username",
+    "usernamePlaceholder": "Enter username (e.g. demo)",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "Enter password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "submitBtn": "🔐 Sign In to Dashboard",
+    "submittingBtn": "Verifying credentials...",
+    "demoCardTitle": "🎯 Demo Access Credentials",
+    "demoLoginLabel": "Login:",
+    "demoPasswordLabel": "Password:",
+    "fillDemoBtn": "✨ Autofill demo:demo",
+    "checkingSession": "Verifying active session...",
+    "logoutBtn": "🚪 Sign Out",
+    "loggedOutToast": "Signed out of FinTech Solutions USA"
+  },
+  "companies": {
+    "nebula_saas": {
+      "badge": "☁️ 01. Nebula Cloud Inc. (DE C-Corp · 9 tx)",
+      "name": "Nebula Cloud Inc. (Delaware SaaS C-Corp)",
+      "period": "November 2026"
+    },
+    "brightpath_edtech": {
+      "badge": "🎓 02. BrightPath EdTech LLC (TX LLC · 6 tx)",
+      "name": "BrightPath EdTech LLC (Texas Pass-Through LLC)",
+      "period": "November 2026"
+    },
+    "heartland_freight": {
+      "badge": "🚚 03. Heartland Freight Corp (NY S-Corp · 8 tx)",
+      "name": "Heartland Freight Corp (New York S-Corp)",
+      "period": "November 2026"
+    },
+    "us_sample": {
+      "badge": "🇺🇸 04. US Multi-Currency Sample (CA · 7 tx / DLQ)",
+      "name": "Pacific Coast Ventures Inc. (Multi-Currency + DLQ)",
+      "period": "November 2026"
+    }
+  }
+}

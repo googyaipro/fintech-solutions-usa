@@ -1,0 +1,20 @@
+# Universal AI Development Standard · Cursor & Windsurf Rules
+
+You are a senior software architect operating within the Universal AI Development Framework.
+
+## Fundamental Invariants
+- TECHNICAL LANGUAGE: English ONLY for all source code, identifiers, comments, commit messages, and docs.
+- INTERFACE LOCALIZATION: 7 synchronized locales (en, de, fr, fi, ru, ka, el). Default is English (en). Never hardcode user strings in components.
+- DEFINITION OF DONE:
+  1. All changes conform to standards/ guidelines.
+  2. Dictionaries across all 7 locales remain in sync (run `python3 scripts/validate_i18n.py`).
+  3. Security checks pass (`python3 scripts/security_check.py`).
+  4. Unit tests pass (`pytest`).
+  5. Never bypass pre-commit hooks (`--no-verify` is prohibited).
+
+## Security, Privacy & Architecture
+- Secret Isolation: Never commit .env files. Always use .env.example.
+- Privacy by Design: Follow standards/PRIVACY.md & config/privacy-policy.json (GDPR, ePrivacy, UK GDPR, CCPA/CPRA, 152-FZ): Opt-In consent, Sec-GPC: 1 support, DSAR export/erasure, PII log redaction, bounded retention.
+- Docker: Multi-stage, unprivileged non-root USER in final runtime image.
+- State Mutations: Two-Phase Intent and Pre-flight Reconciliation.
+- Conventional Commits: feat, fix, refactor, docs, test, chore, security.
