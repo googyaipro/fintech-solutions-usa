@@ -50,11 +50,10 @@
 ```bash
 docker pull igninum/fintech-solutions-usa:0.1.0
 
-mkdir -p storage
 docker run -d --name fintech_solutions_usa_py \
   --restart unless-stopped \
   -p 127.0.0.1:8000:8000 \
-  -v "$(pwd)/storage:/app/storage" \
+  -v fintech_usa_storage:/app/storage \
   -e APP_ENV=production \
   -e DEFAULT_LOCALE=en \
   -e DEFAULT_US_STATE=DE \
@@ -80,6 +79,7 @@ docker compose -f docker-compose.prod.yml ps
 ```
 > **טעינה מחדש של `.env`:** הפקודה `docker compose restart` אינה טוענת מחדש משתנים; הרץ `docker compose -f docker-compose.prod.yml up -d --force-recreate`.
 > **כניסת הדגמה:** פתח `http://127.0.0.1:8000` (או `https://your-domain.example.com`) והתחבר עם `demo` / `demo`.
+> **הרשאות אחסון:** ה-named volume `fintech_usa_storage` שומר אוטומטית על בעלות `UID 1000` (`appuser`) עבור SQLite בכל שרת. אם תעדיף bind mount מקומי (`./storage`), הרץ קודם `mkdir -p storage && sudo chown -R 1000:1000 storage`.
 
 ### אפשרות ב׳: הרצה מקומית מקוד המקור
 ```bash

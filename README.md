@@ -51,11 +51,10 @@ Generate 64-character hex secrets for `FINTECH_API_KEY` and `AUTH_SESSION_SECRET
 ```bash
 docker pull igninum/fintech-solutions-usa:0.1.0
 
-mkdir -p storage
 docker run -d --name fintech_solutions_usa_py \
   --restart unless-stopped \
   -p 127.0.0.1:8000:8000 \
-  -v "$(pwd)/storage:/app/storage" \
+  -v fintech_usa_storage:/app/storage \
   -e APP_ENV=production \
   -e DEFAULT_LOCALE=en \
   -e DEFAULT_US_STATE=DE \
@@ -81,6 +80,7 @@ docker compose -f docker-compose.prod.yml ps
 ```
 > **Reloading `.env` changes:** `docker compose restart` does not reload `.env`; run `docker compose -f docker-compose.prod.yml up -d --force-recreate` instead.
 > **Demo login:** open `http://127.0.0.1:8000` (or `https://your-domain.example.com`) and sign in with `demo` / `demo` (configured via `AUTH_USERNAME` / `AUTH_PASSWORD`).
+> **Storage permissions:** The named volume `fintech_usa_storage` automatically preserves `UID 1000` (`appuser`) ownership for SQLite on any host. If you prefer a host bind mount (`./storage`) instead, run `mkdir -p storage && sudo chown -R 1000:1000 storage` first.
 
 ### Option B: Local Development (Python + Vite)
 ```bash

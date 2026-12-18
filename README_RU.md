@@ -44,11 +44,10 @@
 ```bash
 docker pull igninum/fintech-solutions-usa:0.1.0
 
-mkdir -p storage
 docker run -d --name fintech_solutions_usa_py \
   --restart unless-stopped \
   -p 127.0.0.1:8000:8000 \
-  -v "$(pwd)/storage:/app/storage" \
+  -v fintech_usa_storage:/app/storage \
   -e APP_ENV=production \
   -e DEFAULT_LOCALE=en \
   -e DEFAULT_US_STATE=DE \
@@ -74,6 +73,7 @@ docker compose -f docker-compose.prod.yml ps
 ```
 > **Применение изменений из `.env`:** `docker compose restart` не перечитывает `.env`; используйте `docker compose -f docker-compose.prod.yml up -d --force-recreate`.
 > **Демо-вход:** откройте `http://127.0.0.1:8000` (или `https://your-domain.example.com`) и войдите с `demo` / `demo` (настраивается в `AUTH_USERNAME` / `AUTH_PASSWORD`).
+> **Права доступа к хранилищу:** Named volume `fintech_usa_storage` автоматически сохраняет владельца `UID 1000` (`appuser`) для SQLite на любом сервере. Если нужен bind mount (`./storage`) на хосте, предварительно выполните `mkdir -p storage && sudo chown -R 1000:1000 storage`.
 
 ### Вариант Б: Локальный запуск из исходников
 ```bash

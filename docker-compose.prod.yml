@@ -15,7 +15,7 @@ services:
     ports:
       - "${APP_BIND_HOST:-127.0.0.1}:8000:8000"
     volumes:
-      - ./storage:/app/storage
+      - fintech_usa_storage:/app/storage
     networks:
       - fintech_internal
     deploy:
@@ -27,3 +27,6 @@ services:
 networks:
   fintech_internal:
     driver: bridge
+
+volumes:
+  fintech_usa_storage:
