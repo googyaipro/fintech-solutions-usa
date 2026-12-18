@@ -1,12 +1,44 @@
-# 🇺🇸 FinTech Solutions USA: פלטפורמה אוטונומית לניתוח פיננסי וביקורת AI CFO (חוקי המס של ארה״ב)
+# 🇺🇸 FinTech Solutions USA — פלטפורמה אוטונומית לניתוח פיננסי וביקורת AI CFO (חוקי המס של ארה״ב)
 
 **שפה:** [English (ברירת מחדל)](README.md) | [Русский](README_RU.md) | **עברית**
 
-[![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org)
-[![FastAPI](https://img.shields.io/badge/FastAPI-REST_%26_SPA-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
-[![React 19 + TS](https://img.shields.io/badge/React_19-TypeScript_%2B_Vite-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
-[![Google Gemini](https://img.shields.io/badge/Google_Gemini-4_Neon-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev)
-[![Security: Zero-Trust](https://img.shields.io/badge/Security-Zero--Trust_Hardened-success?style=for-the-badge)](https://github.com/googyaipro)
+<p align="center">
+  <a href="https://orcid.org/0009-0008-0186-4421"><img src="https://img.shields.io/badge/ORCID-0009--0008--0186--4421-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="https://github.com/googyaipro"><img src="https://img.shields.io/badge/GitHub-Production-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Production" /></a>
+  <a href="https://github.com/Mux0moR"><img src="https://img.shields.io/badge/GitHub-Engineering-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Engineering" /></a>
+  <a href="https://www.upwork.com/freelancers/~01dbf198fe30cb068d"><img src="https://img.shields.io/badge/Upwork-Profile-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
+  <a href="https://zenodo.org/doi/10.5281/zenodo.24833726"><img src="https://img.shields.io/badge/Zenodo_DOI-Universal_AI_Framework-024DAD?style=for-the-badge&logo=zenodo&logoColor=white" alt="Zenodo DOI" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.12%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.12+" />
+  <img src="https://img.shields.io/badge/FastAPI-REST_%26_SPA-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React_19-TypeScript_%2B_Vite-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19 + TS" />
+  <img src="https://img.shields.io/badge/Google_Gemini-4_Neon-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini 4 Neon" />
+  <img src="https://img.shields.io/badge/SQLite-WAL_%2B_DLQ-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite WAL + DLQ" />
+  <img src="https://img.shields.io/badge/Telegram-aiogram_3.x-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram aiogram 3.x" />
+</p>
+
+<p align="center">
+  <a href="https://hub.docker.com/r/igninum/fintech-solutions-usa"><img src="https://img.shields.io/badge/Docker_Hub-igninum%2Ffintech--solutions--usa-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Hub" /></a>
+  <img src="https://img.shields.io/badge/Cloudflare-Tunnel-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Tunnel" />
+  <img src="https://img.shields.io/badge/Backend_Tests-43%2F43_PASSED-16A34A?style=flat-square&logo=pytest&logoColor=white" alt="Backend Tests 43/43" />
+  <img src="https://img.shields.io/badge/Frontend_Tests-4%2F4_PASSED-16A34A?style=flat-square&logo=vitest&logoColor=white" alt="Frontend Tests 4/4" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-4%2F4_GREEN-16A34A?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions 4/4" />
+  <img src="https://img.shields.io/badge/Zero--Trust-CCPA_%2F_GLBA_%2F_GDPR-0F766E?style=flat-square&logo=letsencrypt&logoColor=white" alt="Zero-Trust CCPA/GLBA/GDPR" />
+  <img src="https://img.shields.io/badge/US_Tax-LLC_%2F_S--Corp_%2F_C--Corp-0EA5E9?style=flat-square" alt="US Tax Engine" />
+  <img src="https://img.shields.io/badge/i18n-EN_%2F_RU_%2F_HE_RTL-8B5CF6?style=flat-square" alt="i18n EN/RU/HE RTL" />
+</p>
+
+> **מחבר הפרויקט:** **Ingvar O. Kraemer** *(Igor Olegovich Kramarenko)* — [ORCID 0009-0008-0186-4421](https://orcid.org/0009-0008-0186-4421)  
+> **פרופיל והסמכה:** *AI Systems Architect, Python Backend Developer & Certified Cybersecurity Specialist (660 שעות, Skillbox SKB0331655)*  
+> **תפקיד בפרויקט:** תכנון ארכיטקטורה מקצה לקצה, מנוע אופטימיזציית מס פדרלי ומדינתי בארה״ב (`IRC §11 / §199A / §164(f) / §1401`, Wayfair Nexus, IRS 1099-NEC, FinCEN CTR), צינור ביקורת AI CPA/CFO מבוסס Gemini 4 Neon, ממשק React 19 תלת-לשוני EN/RU/HE (RTL), הקשחת Zero-Trust / DevSecOps, אריזת Docker Hub, CI/CD ותיעוד.
+>
+> **מיומנויות ויכולות מפתח:**
+> - **הנדסת FinTech ומיסוי ארה״ב:** חישובי `decimal.Decimal` (`ROUND_HALF_UP`), מידול LLC Schedule C / S-Corp Form 1120-S / C-Corp Form 1120 (`DE`, `WY`, `TX`, `CA`, `NY`), מעקב סף South Dakota v. Wayfair (`$100K/שנה`), ומנתח דפי בנק `OFX / QFX / QBO / CSV` עם אידמפוטנטיות דו-שלבית ותור DLQ.
+> - **אבטחת מידע וסייבר (AppSec / DevSecOps):** מומחה מוסמך לאבטחת סייבר (660 שעות), סשנים חתומי HMAC-SHA256 `HttpOnly` בגישת **Zero-Trust**, אימות מפתחות API בזמן קבוע, הגנות Path Traversal / NUL-byte / Prototype Pollution / Formula Injection, בידוד LLM מפני Prompt Injection (`defang_prompt_injection`), CSP + `DOMPurify`, בקרות פרטיות **US CCPA/CPRA / GLBA / GDPR** והרצת Docker כמשתמש לא-מועדף.
+> - **Python Backend, React 19 ותשתיות:** Python 3.12+ (`FastAPI`, `aiosqlite`, `httpx`, `mypy`, `ruff`, `pytest`), React 19 + TypeScript + Vite (`Vitest`), Telegram (`aiogram 3.x`), סנכרון שערי USD חיים עם מטמון SWR, הפצה ב-Docker Hub, Cloudflare Tunnel ו-GitHub Actions CI/CD.
+> - **תקני הנדסה מונחית-AI:** מחבר תקנים משוחזרים לפיתוח AI — [Universal AI Development Framework (Zenodo DOI)](https://zenodo.org/doi/10.5281/zenodo.24833726).
 
 פלטפורמה עצמאית ברמת ארגון (Enterprise) לחשבונאות ניהולית לפי **US GAAP (`P&L`)**, אופטימיזציית ישויות מס בארה״ב (**LLC Schedule C** מול **S-Corp Form 1120-S** מול **C-Corp Form 1120** במדינות `DE`, `WY`, `TX`, `CA`, `NY`), ניטור סף **South Dakota v. Wayfair** (`$100,000/שנה` Sales Tax), רדאר ציות **IRS Form 1099-NEC / FinCEN CTR** וביקורת US CPA/CFO מבוססת **Google Gemini 4 Neon**.
 

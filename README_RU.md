@@ -1,6 +1,44 @@
-# 🇺🇸 FinTech Solutions USA: Автономная платформа финансовой аналитики и AI-аудита (Законодательство США)
+# 🇺🇸 FinTech Solutions USA — Автономная платформа финансовой аналитики и AI-аудита (Законодательство США)
 
 **Язык:** [English (по умолчанию)](README.md) | **Русский** | [עברית](README_HE.md)
+
+<p align="center">
+  <a href="https://orcid.org/0009-0008-0186-4421"><img src="https://img.shields.io/badge/ORCID-0009--0008--0186--4421-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="https://github.com/googyaipro"><img src="https://img.shields.io/badge/GitHub-Production-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Production" /></a>
+  <a href="https://github.com/Mux0moR"><img src="https://img.shields.io/badge/GitHub-Engineering-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Engineering" /></a>
+  <a href="https://www.upwork.com/freelancers/~01dbf198fe30cb068d"><img src="https://img.shields.io/badge/Upwork-Profile-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
+  <a href="https://zenodo.org/doi/10.5281/zenodo.24833726"><img src="https://img.shields.io/badge/Zenodo_DOI-Universal_AI_Framework-024DAD?style=for-the-badge&logo=zenodo&logoColor=white" alt="Zenodo DOI" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.12%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.12+" />
+  <img src="https://img.shields.io/badge/FastAPI-REST_%26_SPA-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React_19-TypeScript_%2B_Vite-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19 + TS" />
+  <img src="https://img.shields.io/badge/Google_Gemini-4_Neon-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini 4 Neon" />
+  <img src="https://img.shields.io/badge/SQLite-WAL_%2B_DLQ-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite WAL + DLQ" />
+  <img src="https://img.shields.io/badge/Telegram-aiogram_3.x-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram aiogram 3.x" />
+</p>
+
+<p align="center">
+  <a href="https://hub.docker.com/r/igninum/fintech-solutions-usa"><img src="https://img.shields.io/badge/Docker_Hub-igninum%2Ffintech--solutions--usa-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Hub" /></a>
+  <img src="https://img.shields.io/badge/Cloudflare-Tunnel-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Tunnel" />
+  <img src="https://img.shields.io/badge/Backend_Tests-43%2F43_PASSED-16A34A?style=flat-square&logo=pytest&logoColor=white" alt="Backend Tests 43/43" />
+  <img src="https://img.shields.io/badge/Frontend_Tests-4%2F4_PASSED-16A34A?style=flat-square&logo=vitest&logoColor=white" alt="Frontend Tests 4/4" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-4%2F4_GREEN-16A34A?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions 4/4" />
+  <img src="https://img.shields.io/badge/Zero--Trust-CCPA_%2F_GLBA_%2F_GDPR-0F766E?style=flat-square&logo=letsencrypt&logoColor=white" alt="Zero-Trust CCPA/GLBA/GDPR" />
+  <img src="https://img.shields.io/badge/US_Tax-LLC_%2F_S--Corp_%2F_C--Corp-0EA5E9?style=flat-square" alt="US Tax Engine" />
+  <img src="https://img.shields.io/badge/i18n-EN_%2F_RU_%2F_HE_RTL-8B5CF6?style=flat-square" alt="i18n EN/RU/HE RTL" />
+</p>
+
+> **Автор проекта:** **Ingvar O. Kraemer** *(Игорь Олегович Крамаренко)* — [ORCID 0009-0008-0186-4421](https://orcid.org/0009-0008-0186-4421)  
+> **Профиль и сертификация:** *AI Systems Architect, Python Backend Developer & Certified Cybersecurity Specialist (660 ч., Skillbox SKB0331655)*  
+> **Роль в проекте:** End-to-End проектирование архитектуры, движок оптимизации налоговых режимов США (`IRC §11 / §199A / §164(f) / §1401`, Wayfair Nexus, IRS 1099-NEC, FinCEN CTR), AI-аудит CPA/CFO на базе Gemini 4 Neon, трёхъязычный интерфейс EN/RU/HE (RTL) на React 19, Zero-Trust / DevSecOps-укрепление, упаковка на Docker Hub, CI/CD и документация.
+>
+> **Ключевые навыки и компетенции:**
+> - **US FinTech & Tax Engineering:** расчёты в `decimal.Decimal` (`ROUND_HALF_UP`), моделирование LLC Schedule C / S-Corp Form 1120-S / C-Corp Form 1120 (`DE`, `WY`, `TX`, `CA`, `NY`), контроль порога South Dakota v. Wayfair (`$100K/год`), парсер выписок `OFX / QFX / QBO / CSV` с двухфазной идемпотентностью и карантином DLQ.
+> - **Cybersecurity & DevSecOps:** сертифицированный специалист по ИБ (660 ч.), **Zero-Trust** HMAC-SHA256 `HttpOnly` сессии, проверка API-ключей в постоянном времени, защита от Path Traversal / NUL-байтов / Prototype Pollution / Formula Injection, изоляция LLM от Prompt Injection (`defang_prompt_injection`), CSP + `DOMPurify`, приватность **US CCPA/CPRA / GLBA / GDPR** и непривилегированный Docker-рантайм.
+> - **Python Backend, React 19 & Infrastructure:** Python 3.12+ (`FastAPI`, `aiosqlite`, `httpx`, `mypy`, `ruff`, `pytest`), React 19 + TypeScript + Vite (`Vitest`), Telegram (`aiogram 3.x`), живые курсы USD с SWR-кэшем, публикация на Docker Hub, Cloudflare Tunnel и GitHub Actions CI/CD.
+> - **AI-Native Engineering Standards:** автор воспроизводимых стандартов AI-разработки — [Universal AI Development Framework (Zenodo DOI)](https://zenodo.org/doi/10.5281/zenodo.24833726).
 
 Автономная enterprise-платформа для управленческого учёта **US GAAP (`P&L`)**, оптимизации налоговых режимов США (**LLC Schedule C** vs **S-Corp Form 1120-S** vs **C-Corp Form 1120** в штатах `DE`, `WY`, `TX`, `CA`, `NY`), контроля порога **South Dakota v. Wayfair** (`$100,000/год` Sales Tax), комплаенс-радара **IRS 1099-NEC / FinCEN CTR** и аудита US CPA/CFO на базе **Google Gemini 4 Neon**.
 
