@@ -30,8 +30,8 @@
   <img src="https://img.shields.io/badge/i18n-EN_%2F_RU_%2F_HE_RTL-8B5CF6?style=flat-square" alt="i18n EN/RU/HE RTL" />
 </p>
 
-> **מחבר הפרויקט:** **Ingvar O. Kraemer** *(Igor Olegovich Kramarenko)* — [ORCID 0009-0008-0186-4421](https://orcid.org/0009-0008-0186-4421)  
-> **פרופיל והסמכה:** *AI Systems Architect, Python Backend Developer & Certified Cybersecurity Specialist (660 שעות, Skillbox SKB0331655)*  
+> **מחבר הפרויקט:** **Ingvar O. Kraemer** *(Igor Olegovich Kramarenko)* — [ORCID 0009-0008-0186-4421](https://orcid.org/0009-0008-0186-4421)<br/>
+> **פרופיל והסמכה:** *AI Systems Architect, Python Backend Developer & Certified Cybersecurity Specialist (660 שעות, Skillbox SKB0331655)*<br/>
 > **תפקיד בפרויקט:** תכנון ארכיטקטורה מקצה לקצה, מנוע אופטימיזציית מס פדרלי ומדינתי בארה״ב (`IRC §11 / §199A / §164(f) / §1401`, Wayfair Nexus, IRS 1099-NEC, FinCEN CTR), צינור ביקורת AI CPA/CFO מבוסס Gemini 4 Neon, ממשק React 19 תלת-לשוני EN/RU/HE (RTL), הקשחת Zero-Trust / DevSecOps, אריזת Docker Hub, CI/CD ותיעוד.
 >
 > **מיומנויות ויכולות מפתח:**
